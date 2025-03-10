@@ -1,0 +1,57 @@
+HELP.md
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+
+# Archivos de configuracion del entorno
+.idea/
+.vscode/
+*.iml
+
+# Archivos de compilacion y dependencias
+target/
+build/
+out/
+*.class
+*.jar
+*.war
+node_modules/
+vendor/
+
+# Archivos de configuracion del sistema operativo
+Thumbs.db
+.DS_Store
+
+# Archivos de configuracion de herramientas
+*.log
+*.tmp
+*.swp
+
+# Archivos sensibles
+.env
+*.key
+*.pem
