@@ -1,6 +1,0 @@
-com\example\demo\DemoApplication.class
-com\example\demo\TestController.class
-com\example\demo\DatabaseTestRunner.class
-com\example\demo\entity\Employee.class
-com\example\demo\controller\EmployeeController.class
-com\example\demo\repository\EmployeeRepository.class
