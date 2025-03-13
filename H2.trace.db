@@ -1,0 +1,1518 @@
+2025-03-11 16:36:57.245142Z database: opening C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2 (build 232)
+2025-03-11 16:36:57.351907Z lock: 1 exclusive requesting for SYS 
+2025-03-11 16:36:57.351907Z lock: 1 exclusive added for SYS 
+2025-03-11 16:36:57.432445Z lock: 1 exclusive unlock SYS 
+2025-03-11 16:36:57.439588Z database: opened C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2
+2025-03-11 16:36:57.443863Z database: connecting session #3 to C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2
+2025-03-11 16:36:57.448873Z jdbc[3]: 
+/*SQL */SET TRACE_LEVEL_FILE 3;
+2025-03-11 16:36:57.449875Z jdbc[3]: 
+/**/Connection conn0 = DriverManager.getConnection("jdbc:h2:file:C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2;TRACE_LEVEL_FILE=3", "SA", "");
+2025-03-11 16:36:57.452873Z jdbc[3]: 
+/**/conn0.isReadOnly();
+2025-03-11 16:36:57.457974Z jdbc[3]: 
+/*SQL #:1 t:1*/CALL READONLY();
+2025-03-11 16:36:57.457974Z jdbc[3]: 
+/**/conn0.getAutoCommit();
+2025-03-11 16:36:57.461873Z jdbc[3]: 
+/**/conn0.isValid(1);
+2025-03-11 16:36:57.461873Z jdbc[3]: 
+/**/conn0.getTransactionIsolation();
+2025-03-11 16:36:57.461873Z jdbc[3]: 
+/**/conn0.getTransactionIsolation();
+2025-03-11 16:36:57.483614Z jdbc[3]: 
+/**/DatabaseMetaData dbMeta0 = conn0.getMetaData();
+2025-03-11 16:36:57.491919Z jdbc[3]: 
+/**/dbMeta0.getDatabaseProductName();
+2025-03-11 16:36:57.492918Z jdbc[3]: 
+/**/dbMeta0.getURL();
+2025-03-11 16:36:57.500337Z jdbc[3]: 
+/**/conn0.clearWarnings();
+2025-03-11 16:36:57.569596Z database: connecting session #4 to C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2
+2025-03-11 16:36:57.570593Z jdbc[4]: 
+/*SQL */SET TRACE_LEVEL_FILE 3;
+2025-03-11 16:36:57.570593Z jdbc[4]: 
+/**/Connection conn1 = DriverManager.getConnection("jdbc:h2:file:C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2;TRACE_LEVEL_FILE=3", "SA", "");
+2025-03-11 16:36:57.570593Z jdbc[4]: 
+/**/conn1.isReadOnly();
+2025-03-11 16:36:57.570593Z jdbc[4]: 
+/*SQL #:1*/CALL READONLY();
+2025-03-11 16:36:57.570593Z jdbc[4]: 
+/**/conn1.getAutoCommit();
+2025-03-11 16:36:57.603618Z database: connecting session #5 to C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2
+2025-03-11 16:36:57.603618Z jdbc[5]: 
+/*SQL */SET TRACE_LEVEL_FILE 3;
+2025-03-11 16:36:57.603618Z jdbc[5]: 
+/**/Connection conn2 = DriverManager.getConnection("jdbc:h2:file:C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2;TRACE_LEVEL_FILE=3", "SA", "");
+2025-03-11 16:36:57.603618Z jdbc[5]: 
+/**/conn2.isReadOnly();
+2025-03-11 16:36:57.604619Z jdbc[5]: 
+/*SQL #:1*/CALL READONLY();
+2025-03-11 16:36:57.604619Z jdbc[5]: 
+/**/conn2.getAutoCommit();
+2025-03-11 16:36:57.635669Z database: connecting session #6 to C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2
+2025-03-11 16:36:57.636701Z jdbc[6]: 
+/*SQL */SET TRACE_LEVEL_FILE 3;
+2025-03-11 16:36:57.636701Z jdbc[6]: 
+/**/Connection conn3 = DriverManager.getConnection("jdbc:h2:file:C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2;TRACE_LEVEL_FILE=3", "SA", "");
+2025-03-11 16:36:57.636701Z jdbc[6]: 
+/**/conn3.isReadOnly();
+2025-03-11 16:36:57.636701Z jdbc[6]: 
+/*SQL #:1*/CALL READONLY();
+2025-03-11 16:36:57.636701Z jdbc[6]: 
+/**/conn3.getAutoCommit();
+2025-03-11 16:36:57.669939Z database: connecting session #7 to C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2
+2025-03-11 16:36:57.670938Z jdbc[7]: 
+/*SQL */SET TRACE_LEVEL_FILE 3;
+2025-03-11 16:36:57.670938Z jdbc[7]: 
+/**/Connection conn4 = DriverManager.getConnection("jdbc:h2:file:C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2;TRACE_LEVEL_FILE=3", "SA", "");
+2025-03-11 16:36:57.671940Z jdbc[7]: 
+/**/conn4.isReadOnly();
+2025-03-11 16:36:57.671940Z jdbc[7]: 
+/*SQL #:1*/CALL READONLY();
+2025-03-11 16:36:57.671940Z jdbc[7]: 
+/**/conn4.getAutoCommit();
+2025-03-11 16:36:57.703944Z database: connecting session #8 to C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2
+2025-03-11 16:36:57.703944Z jdbc[8]: 
+/*SQL */SET TRACE_LEVEL_FILE 3;
+2025-03-11 16:36:57.704937Z jdbc[8]: 
+/**/Connection conn5 = DriverManager.getConnection("jdbc:h2:file:C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2;TRACE_LEVEL_FILE=3", "SA", "");
+2025-03-11 16:36:57.704937Z jdbc[8]: 
+/**/conn5.isReadOnly();
+2025-03-11 16:36:57.704937Z jdbc[8]: 
+/*SQL #:1*/CALL READONLY();
+2025-03-11 16:36:57.704937Z jdbc[8]: 
+/**/conn5.getAutoCommit();
+2025-03-11 16:36:57.736182Z database: connecting session #9 to C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2
+2025-03-11 16:36:57.737188Z jdbc[9]: 
+/*SQL */SET TRACE_LEVEL_FILE 3;
+2025-03-11 16:36:57.737188Z jdbc[9]: 
+/**/Connection conn6 = DriverManager.getConnection("jdbc:h2:file:C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2;TRACE_LEVEL_FILE=3", "SA", "");
+2025-03-11 16:36:57.737188Z jdbc[9]: 
+/**/conn6.isReadOnly();
+2025-03-11 16:36:57.737188Z jdbc[9]: 
+/*SQL #:1*/CALL READONLY();
+2025-03-11 16:36:57.737188Z jdbc[9]: 
+/**/conn6.getAutoCommit();
+2025-03-11 16:36:57.769348Z database: connecting session #10 to C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2
+2025-03-11 16:36:57.769348Z jdbc[10]: 
+/*SQL */SET TRACE_LEVEL_FILE 3;
+2025-03-11 16:36:57.769348Z jdbc[10]: 
+/**/Connection conn7 = DriverManager.getConnection("jdbc:h2:file:C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2;TRACE_LEVEL_FILE=3", "SA", "");
+2025-03-11 16:36:57.769348Z jdbc[10]: 
+/**/conn7.isReadOnly();
+2025-03-11 16:36:57.769348Z jdbc[10]: 
+/*SQL #:1*/CALL READONLY();
+2025-03-11 16:36:57.770343Z jdbc[10]: 
+/**/conn7.getAutoCommit();
+2025-03-11 16:36:57.801911Z database: connecting session #11 to C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2
+2025-03-11 16:36:57.801911Z jdbc[11]: 
+/*SQL */SET TRACE_LEVEL_FILE 3;
+2025-03-11 16:36:57.801911Z jdbc[11]: 
+/**/Connection conn8 = DriverManager.getConnection("jdbc:h2:file:C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2;TRACE_LEVEL_FILE=3", "SA", "");
+2025-03-11 16:36:57.802914Z jdbc[11]: 
+/**/conn8.isReadOnly();
+2025-03-11 16:36:57.802914Z jdbc[11]: 
+/*SQL #:1*/CALL READONLY();
+2025-03-11 16:36:57.802914Z jdbc[11]: 
+/**/conn8.getAutoCommit();
+2025-03-11 16:36:57.834931Z database: connecting session #12 to C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2
+2025-03-11 16:36:57.834931Z jdbc[12]: 
+/*SQL */SET TRACE_LEVEL_FILE 3;
+2025-03-11 16:36:57.834931Z jdbc[12]: 
+/**/Connection conn9 = DriverManager.getConnection("jdbc:h2:file:C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2;TRACE_LEVEL_FILE=3", "SA", "");
+2025-03-11 16:36:57.835934Z jdbc[12]: 
+/**/conn9.isReadOnly();
+2025-03-11 16:36:57.835934Z jdbc[12]: 
+/*SQL #:1*/CALL READONLY();
+2025-03-11 16:36:57.835934Z jdbc[12]: 
+/**/conn9.getAutoCommit();
+2025-03-11 16:36:58.207267Z jdbc[3]: 
+/**/conn0.isValid(5);
+2025-03-11 16:36:58.207267Z jdbc[3]: 
+/**/conn0.getTransactionIsolation();
+2025-03-11 16:36:58.208259Z jdbc[3]: 
+/**/DatabaseMetaData dbMeta1 = conn0.getMetaData();
+2025-03-11 16:36:58.209259Z jdbc[3]: 
+/**/dbMeta1.getDatabaseProductName();
+2025-03-11 16:36:58.209259Z jdbc[3]: 
+/**/dbMeta1.getDatabaseProductVersion();
+2025-03-11 16:36:58.210348Z jdbc[3]: 
+/**/dbMeta1.getDatabaseMajorVersion();
+2025-03-11 16:36:58.210348Z jdbc[3]: 
+/**/dbMeta1.getDatabaseMinorVersion();
+2025-03-11 16:36:58.210348Z jdbc[3]: 
+/**/dbMeta1.getDatabaseProductVersion();
+2025-03-11 16:36:58.210348Z jdbc[3]: 
+/**/dbMeta1.getDatabaseMajorVersion();
+2025-03-11 16:36:58.210348Z jdbc[3]: 
+/**/dbMeta1.getDatabaseMinorVersion();
+2025-03-11 16:36:58.211255Z jdbc[3]: 
+/**/dbMeta1.getDriverName();
+2025-03-11 16:36:58.211255Z jdbc[3]: 
+/**/dbMeta1.getDriverMajorVersion();
+2025-03-11 16:36:58.211255Z jdbc[3]: 
+/**/dbMeta1.getDriverMinorVersion();
+2025-03-11 16:36:58.211255Z jdbc[3]: 
+/**/dbMeta1.getSQLKeywords();
+2025-03-11 16:36:58.236278Z jdbc[3]: 
+/**/dbMeta1.supportsCatalogsInTableDefinitions();
+2025-03-11 16:36:58.236278Z jdbc[3]: 
+/**/dbMeta1.supportsSchemasInTableDefinitions();
+2025-03-11 16:36:58.237276Z jdbc[3]: 
+/**/dbMeta1.storesLowerCaseIdentifiers();
+2025-03-11 16:36:58.238279Z jdbc[3]: 
+/**/dbMeta1.storesUpperCaseIdentifiers();
+2025-03-11 16:36:58.238279Z jdbc[3]: 
+/**/dbMeta1.storesMixedCaseIdentifiers();
+2025-03-11 16:36:58.238279Z jdbc[3]: 
+/**/dbMeta1.storesUpperCaseIdentifiers();
+2025-03-11 16:36:58.238279Z jdbc[3]: 
+/**/dbMeta1.storesLowerCaseQuotedIdentifiers();
+2025-03-11 16:36:58.238279Z jdbc[3]: 
+/**/dbMeta1.storesUpperCaseQuotedIdentifiers();
+2025-03-11 16:36:58.238279Z jdbc[3]: 
+/**/dbMeta1.storesMixedCaseQuotedIdentifiers();
+2025-03-11 16:36:58.239789Z jdbc[3]: 
+/**/conn0.getCatalog();
+2025-03-11 16:36:58.242802Z jdbc[3]: 
+/*SQL #:1*/CALL DATABASE();
+2025-03-11 16:36:58.243802Z jdbc[3]: 
+/**/dbMeta1.supportsNamedParameters();
+2025-03-11 16:36:58.243802Z jdbc[3]: 
+/**/dbMeta1.supportsResultSetType(1004);
+2025-03-11 16:36:58.243802Z jdbc[3]: 
+/**/dbMeta1.supportsGetGeneratedKeys();
+2025-03-11 16:36:58.243802Z jdbc[3]: 
+/**/dbMeta1.supportsBatchUpdates();
+2025-03-11 16:36:58.243802Z jdbc[3]: 
+/**/dbMeta1.dataDefinitionIgnoredInTransactions();
+2025-03-11 16:36:58.243802Z jdbc[3]: 
+/**/dbMeta1.dataDefinitionCausesTransactionCommit();
+2025-03-11 16:36:58.243802Z jdbc[3]: 
+/**/dbMeta1.getSQLStateType();
+2025-03-11 16:36:58.244800Z jdbc[3]: 
+/**/conn0.getSchema();
+2025-03-11 16:36:58.244800Z jdbc[3]: 
+/**/conn0.getSchema();
+2025-03-11 16:36:58.244800Z jdbc[3]: 
+/**/dbMeta1.supportsNamedParameters();
+2025-03-11 16:36:58.247796Z jdbc[3]: 
+/**/dbMeta1.getCatalogSeparator();
+2025-03-11 16:36:58.247796Z jdbc[3]: 
+/**/dbMeta1.isCatalogAtStart();
+2025-03-11 16:36:58.251803Z jdbc[3]: 
+/**/DatabaseMetaData dbMeta2 = conn0.getMetaData();
+2025-03-11 16:36:58.251803Z jdbc[3]: 
+/**/dbMeta2.getJDBCMajorVersion();
+2025-03-11 16:36:58.252802Z jdbc[3]: 
+/**/Clob clob0 = conn0.createClob();
+2025-03-11 16:36:58.255798Z jdbc[3]: 
+/**/clob0.free();
+2025-03-11 16:36:58.255798Z jdbc[3]: 
+/**/NClob clob1 = conn0.createNClob();
+2025-03-11 16:36:58.255798Z jdbc[3]: 
+/**/clob1.free();
+2025-03-11 16:36:58.255798Z jdbc[3]: 
+/**/conn0.clearWarnings();
+2025-03-11 16:36:59.747087Z jdbc[3]: 
+/**/conn0.isValid(5);
+2025-03-11 16:36:59.747087Z jdbc[3]: 
+/**/conn0.getTransactionIsolation();
+2025-03-11 16:36:59.748089Z jdbc[3]: 
+/**/DatabaseMetaData dbMeta3 = conn0.getMetaData();
+2025-03-11 16:36:59.748089Z jdbc[3]: 
+/**/dbMeta3.getURL();
+2025-03-11 16:36:59.748089Z jdbc[3]: 
+/**/conn0.clearWarnings();
+2025-03-11 16:36:59.847773Z jdbc[3]: 
+/**/Statement stat0 = conn0.createStatement();
+2025-03-11 16:36:59.851774Z jdbc[3]: 
+/**/stat0.execute("SELECT 1");
+2025-03-11 16:36:59.861774Z jdbc[3]: Plan       : calculate cost for plan [DUAL:0:org.h2.table.DualTable@64de9fa4]
+2025-03-11 16:36:59.861774Z jdbc[3]: Plan       :   for table filter DUAL:0:org.h2.table.DualTable@64de9fa4
+2025-03-11 16:36:59.865686Z jdbc[3]: Table      :     potential plan item cost 1 index dual index
+2025-03-11 16:36:59.865686Z jdbc[3]: Plan       :   best plan item cost 1 index dual index
+2025-03-11 16:36:59.865686Z jdbc[3]: Plan       : plan cost 2
+2025-03-11 16:36:59.869689Z jdbc[3]: 
+/*SQL #:1 t:1*/SELECT 1;
+2025-03-11 16:36:59.874687Z jdbc[3]: 
+/**/stat0.close();
+2025-03-11 16:36:59.874687Z jdbc[3]: 
+/**/conn0.clearWarnings();
+2025-03-11 16:37:36.442677Z jdbc[3]: 
+/**/conn0.isValid(5);
+2025-03-11 16:37:36.442677Z jdbc[3]: 
+/**/conn0.getTransactionIsolation();
+2025-03-11 16:37:36.443659Z jdbc[3]: 
+/**/Statement stat1 = conn0.createStatement();
+2025-03-11 16:37:36.443659Z jdbc[3]: 
+/**/ResultSet rs1 = stat1.executeQuery("SELECT 1");
+2025-03-11 16:37:36.443659Z jdbc[3]: 
+/*SQL #:1*/SELECT 1;
+2025-03-11 16:37:36.446859Z jdbc[3]: 
+/**/rs1.next();
+2025-03-11 16:37:36.446859Z jdbc[3]: 
+/**/ResultSetMetaData rsMeta0 = rs1.getMetaData();
+2025-03-11 16:37:36.447874Z jdbc[3]: 
+/**/conn0.getCatalog();
+2025-03-11 16:37:36.448870Z jdbc[3]: 
+/**/rsMeta0.getColumnCount();
+2025-03-11 16:37:36.448870Z jdbc[3]: 
+/**/rs1.getInt(1);
+2025-03-11 16:37:36.448870Z jdbc[3]: 
+/**/rs1.wasNull();
+2025-03-11 16:37:36.448870Z jdbc[3]: 
+/**/rs1.next();
+2025-03-11 16:37:36.448870Z jdbc[3]: 
+/**/rs1.close();
+2025-03-11 16:37:36.448870Z jdbc[3]: 
+/**/stat1.close();
+2025-03-11 16:37:36.448870Z jdbc[3]: 
+/**/conn0.clearWarnings();
+2025-03-11 16:38:06.316608Z database: closing C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2 from shutdown hook
+2025-03-11 16:38:06.316608Z lock: 3 shared read unlock SYS 
+2025-03-11 16:38:06.316608Z database: disconnecting session #3
+2025-03-11 16:38:06.317643Z database: disconnected session #3
+2025-03-11 16:38:06.317643Z lock: 4 shared read unlock SYS 
+2025-03-11 16:38:06.317643Z database: disconnecting session #4
+2025-03-11 16:38:06.317643Z database: disconnected session #4
+2025-03-11 16:38:06.317643Z lock: 5 shared read unlock SYS 
+2025-03-11 16:38:06.317643Z database: disconnecting session #5
+2025-03-11 16:38:06.317643Z database: disconnected session #5
+2025-03-11 16:38:06.318955Z lock: 6 shared read unlock SYS 
+2025-03-11 16:38:06.318955Z database: disconnecting session #6
+2025-03-11 16:38:06.318955Z database: disconnected session #6
+2025-03-11 16:38:06.318955Z lock: 7 shared read unlock SYS 
+2025-03-11 16:38:06.318955Z database: disconnecting session #7
+2025-03-11 16:38:06.318955Z database: disconnected session #7
+2025-03-11 16:38:06.318955Z lock: 8 shared read unlock SYS 
+2025-03-11 16:38:06.318955Z database: disconnecting session #8
+2025-03-11 16:38:06.318955Z database: disconnected session #8
+2025-03-11 16:38:06.318955Z lock: 9 shared read unlock SYS 
+2025-03-11 16:38:06.319965Z database: disconnecting session #9
+2025-03-11 16:38:06.319965Z database: disconnected session #9
+2025-03-11 16:38:06.319965Z lock: 10 shared read unlock SYS 
+2025-03-11 16:38:06.319965Z database: disconnecting session #10
+2025-03-11 16:38:06.319965Z database: disconnected session #10
+2025-03-11 16:38:06.319965Z lock: 11 shared read unlock SYS 
+2025-03-11 16:38:06.319965Z database: disconnecting session #11
+2025-03-11 16:38:06.319965Z database: disconnected session #11
+2025-03-11 16:38:06.321067Z lock: 12 shared read unlock SYS 
+2025-03-11 16:38:06.321067Z database: disconnecting session #12
+2025-03-11 16:38:06.321067Z database: disconnected session #12
+2025-03-11 16:38:06.321067Z database: closing C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2
+2025-03-11 16:38:06.321067Z lock: 2 shared read unlock SYS 
+2025-03-11 16:38:06.321967Z lock: 1 shared read unlock SYS 
+2025-03-11 16:38:06.323422Z database: closed
+2025-03-11 16:38:06.339868Z jdbc[3]: 
+/**/conn0.isClosed();
+2025-03-11 16:38:06.339868Z jdbc[3]: 
+/**/conn0.close();
+2025-03-11 16:38:06.345966Z jdbc[3]: 
+/**/conn0.close();
+2025-03-11 16:38:06.345966Z jdbc[4]: 
+/**/conn1.isClosed();
+2025-03-11 16:38:06.348464Z jdbc[4]: 
+/**/conn1.close();
+2025-03-11 16:38:06.348464Z jdbc[4]: 
+/**/conn1.close();
+2025-03-11 16:38:06.353881Z jdbc[5]: 
+/**/conn2.isClosed();
+2025-03-11 16:38:06.355091Z jdbc[5]: 
+/**/conn2.close();
+2025-03-11 16:38:06.357271Z jdbc[5]: 
+/**/conn2.close();
+2025-03-11 16:38:06.357271Z jdbc[6]: 
+/**/conn3.isClosed();
+2025-03-11 16:38:06.357271Z jdbc[6]: 
+/**/conn3.close();
+2025-03-11 16:38:06.357271Z jdbc[6]: 
+/**/conn3.close();
+2025-03-11 16:38:06.357271Z jdbc[7]: 
+/**/conn4.isClosed();
+2025-03-11 16:38:06.357271Z jdbc[7]: 
+/**/conn4.close();
+2025-03-11 16:38:06.369848Z jdbc[7]: 
+/**/conn4.close();
+2025-03-11 16:38:06.369848Z jdbc[8]: 
+/**/conn5.isClosed();
+2025-03-11 16:38:06.369848Z jdbc[8]: 
+/**/conn5.close();
+2025-03-11 16:38:06.369848Z jdbc[8]: 
+/**/conn5.close();
+2025-03-11 16:38:06.382868Z jdbc[9]: 
+/**/conn6.isClosed();
+2025-03-11 16:38:06.386277Z jdbc[9]: 
+/**/conn6.close();
+2025-03-11 16:38:06.388446Z jdbc[9]: 
+/**/conn6.close();
+2025-03-11 16:38:06.389806Z jdbc[10]: 
+/**/conn7.isClosed();
+2025-03-11 16:38:06.389806Z jdbc[10]: 
+/**/conn7.close();
+2025-03-11 16:38:06.389806Z jdbc[10]: 
+/**/conn7.close();
+2025-03-11 16:38:06.398345Z jdbc[11]: 
+/**/conn8.isClosed();
+2025-03-11 16:38:06.401356Z jdbc[11]: 
+/**/conn8.close();
+2025-03-11 16:38:06.401356Z jdbc[11]: 
+/**/conn8.close();
+2025-03-11 16:38:06.401356Z jdbc[12]: 
+/**/conn9.isClosed();
+2025-03-11 16:38:06.401356Z jdbc[12]: 
+/**/conn9.close();
+2025-03-11 16:38:06.401356Z jdbc[12]: 
+/**/conn9.close();
+2025-03-11 16:38:11.416907Z database: opening C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2 (build 232)
+2025-03-11 16:38:11.481453Z lock: 1 exclusive requesting for SYS 
+2025-03-11 16:38:11.481453Z lock: 1 exclusive added for SYS 
+2025-03-11 16:38:11.538372Z lock: 1 exclusive unlock SYS 
+2025-03-11 16:38:11.544097Z database: opened C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2
+2025-03-11 16:38:11.547389Z database: connecting session #3 to C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2
+2025-03-11 16:38:11.551020Z jdbc[3]: 
+/*SQL */SET TRACE_LEVEL_FILE 3;
+2025-03-11 16:38:11.552121Z jdbc[3]: 
+/**/Connection conn0 = DriverManager.getConnection("jdbc:h2:file:C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2;TRACE_LEVEL_FILE=3", "SA", "");
+2025-03-11 16:38:11.554268Z jdbc[3]: 
+/**/conn0.isReadOnly();
+2025-03-11 16:38:11.559267Z jdbc[3]: 
+/*SQL #:1*/CALL READONLY();
+2025-03-11 16:38:11.559267Z jdbc[3]: 
+/**/conn0.getAutoCommit();
+2025-03-11 16:38:11.562269Z jdbc[3]: 
+/**/conn0.isValid(1);
+2025-03-11 16:38:11.563272Z jdbc[3]: 
+/**/conn0.getTransactionIsolation();
+2025-03-11 16:38:11.563272Z jdbc[3]: 
+/**/conn0.getTransactionIsolation();
+2025-03-11 16:38:11.580274Z jdbc[3]: 
+/**/DatabaseMetaData dbMeta0 = conn0.getMetaData();
+2025-03-11 16:38:11.587274Z jdbc[3]: 
+/**/dbMeta0.getDatabaseProductName();
+2025-03-11 16:38:11.588276Z jdbc[3]: 
+/**/dbMeta0.getURL();
+2025-03-11 16:38:11.594273Z jdbc[3]: 
+/**/conn0.clearWarnings();
+2025-03-11 16:38:11.670880Z database: connecting session #4 to C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2
+2025-03-11 16:38:11.670880Z jdbc[4]: 
+/*SQL */SET TRACE_LEVEL_FILE 3;
+2025-03-11 16:38:11.670880Z jdbc[4]: 
+/**/Connection conn1 = DriverManager.getConnection("jdbc:h2:file:C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2;TRACE_LEVEL_FILE=3", "SA", "");
+2025-03-11 16:38:11.670880Z jdbc[4]: 
+/**/conn1.isReadOnly();
+2025-03-11 16:38:11.671882Z jdbc[4]: 
+/*SQL #:1*/CALL READONLY();
+2025-03-11 16:38:11.671882Z jdbc[4]: 
+/**/conn1.getAutoCommit();
+2025-03-11 16:38:11.702589Z database: connecting session #5 to C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2
+2025-03-11 16:38:11.703503Z jdbc[5]: 
+/*SQL */SET TRACE_LEVEL_FILE 3;
+2025-03-11 16:38:11.703503Z jdbc[5]: 
+/**/Connection conn2 = DriverManager.getConnection("jdbc:h2:file:C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2;TRACE_LEVEL_FILE=3", "SA", "");
+2025-03-11 16:38:11.703503Z jdbc[5]: 
+/**/conn2.isReadOnly();
+2025-03-11 16:38:11.703503Z jdbc[5]: 
+/*SQL #:1*/CALL READONLY();
+2025-03-11 16:38:11.703503Z jdbc[5]: 
+/**/conn2.getAutoCommit();
+2025-03-11 16:38:11.736691Z database: connecting session #6 to C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2
+2025-03-11 16:38:11.736691Z jdbc[6]: 
+/*SQL */SET TRACE_LEVEL_FILE 3;
+2025-03-11 16:38:11.736691Z jdbc[6]: 
+/**/Connection conn3 = DriverManager.getConnection("jdbc:h2:file:C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2;TRACE_LEVEL_FILE=3", "SA", "");
+2025-03-11 16:38:11.736691Z jdbc[6]: 
+/**/conn3.isReadOnly();
+2025-03-11 16:38:11.737693Z jdbc[6]: 
+/*SQL #:1*/CALL READONLY();
+2025-03-11 16:38:11.737693Z jdbc[6]: 
+/**/conn3.getAutoCommit();
+2025-03-11 16:38:11.768032Z database: connecting session #7 to C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2
+2025-03-11 16:38:11.769031Z jdbc[7]: 
+/*SQL */SET TRACE_LEVEL_FILE 3;
+2025-03-11 16:38:11.769031Z jdbc[7]: 
+/**/Connection conn4 = DriverManager.getConnection("jdbc:h2:file:C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2;TRACE_LEVEL_FILE=3", "SA", "");
+2025-03-11 16:38:11.769031Z jdbc[7]: 
+/**/conn4.isReadOnly();
+2025-03-11 16:38:11.769031Z jdbc[7]: 
+/*SQL #:1*/CALL READONLY();
+2025-03-11 16:38:11.769031Z jdbc[7]: 
+/**/conn4.getAutoCommit();
+2025-03-11 16:38:11.799811Z database: connecting session #8 to C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2
+2025-03-11 16:38:11.800837Z jdbc[8]: 
+/*SQL */SET TRACE_LEVEL_FILE 3;
+2025-03-11 16:38:11.800837Z jdbc[8]: 
+/**/Connection conn5 = DriverManager.getConnection("jdbc:h2:file:C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2;TRACE_LEVEL_FILE=3", "SA", "");
+2025-03-11 16:38:11.800837Z jdbc[8]: 
+/**/conn5.isReadOnly();
+2025-03-11 16:38:11.800837Z jdbc[8]: 
+/*SQL #:1*/CALL READONLY();
+2025-03-11 16:38:11.800837Z jdbc[8]: 
+/**/conn5.getAutoCommit();
+2025-03-11 16:38:11.833591Z database: connecting session #9 to C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2
+2025-03-11 16:38:11.834592Z jdbc[9]: 
+/*SQL */SET TRACE_LEVEL_FILE 3;
+2025-03-11 16:38:11.834592Z jdbc[9]: 
+/**/Connection conn6 = DriverManager.getConnection("jdbc:h2:file:C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2;TRACE_LEVEL_FILE=3", "SA", "");
+2025-03-11 16:38:11.834592Z jdbc[9]: 
+/**/conn6.isReadOnly();
+2025-03-11 16:38:11.834592Z jdbc[9]: 
+/*SQL #:1*/CALL READONLY();
+2025-03-11 16:38:11.834592Z jdbc[9]: 
+/**/conn6.getAutoCommit();
+2025-03-11 16:38:11.867841Z database: connecting session #10 to C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2
+2025-03-11 16:38:11.867841Z jdbc[10]: 
+/*SQL */SET TRACE_LEVEL_FILE 3;
+2025-03-11 16:38:11.867841Z jdbc[10]: 
+/**/Connection conn7 = DriverManager.getConnection("jdbc:h2:file:C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2;TRACE_LEVEL_FILE=3", "SA", "");
+2025-03-11 16:38:11.867841Z jdbc[10]: 
+/**/conn7.isReadOnly();
+2025-03-11 16:38:11.868842Z jdbc[10]: 
+/*SQL #:1*/CALL READONLY();
+2025-03-11 16:38:11.868842Z jdbc[10]: 
+/**/conn7.getAutoCommit();
+2025-03-11 16:38:11.901990Z database: connecting session #11 to C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2
+2025-03-11 16:38:11.901990Z jdbc[11]: 
+/*SQL */SET TRACE_LEVEL_FILE 3;
+2025-03-11 16:38:11.901990Z jdbc[11]: 
+/**/Connection conn8 = DriverManager.getConnection("jdbc:h2:file:C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2;TRACE_LEVEL_FILE=3", "SA", "");
+2025-03-11 16:38:11.901990Z jdbc[11]: 
+/**/conn8.isReadOnly();
+2025-03-11 16:38:11.902987Z jdbc[11]: 
+/*SQL #:1*/CALL READONLY();
+2025-03-11 16:38:11.902987Z jdbc[11]: 
+/**/conn8.getAutoCommit();
+2025-03-11 16:38:11.938822Z database: connecting session #12 to C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2
+2025-03-11 16:38:11.940133Z jdbc[12]: 
+/*SQL */SET TRACE_LEVEL_FILE 3;
+2025-03-11 16:38:11.940133Z jdbc[12]: 
+/**/Connection conn9 = DriverManager.getConnection("jdbc:h2:file:C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2;TRACE_LEVEL_FILE=3", "SA", "");
+2025-03-11 16:38:11.940133Z jdbc[12]: 
+/**/conn9.isReadOnly();
+2025-03-11 16:38:11.940133Z jdbc[12]: 
+/*SQL #:1*/CALL READONLY();
+2025-03-11 16:38:11.941143Z jdbc[12]: 
+/**/conn9.getAutoCommit();
+2025-03-11 16:38:12.249147Z jdbc[3]: 
+/**/conn0.isValid(5);
+2025-03-11 16:38:12.250148Z jdbc[3]: 
+/**/conn0.getTransactionIsolation();
+2025-03-11 16:38:12.250148Z jdbc[3]: 
+/**/DatabaseMetaData dbMeta1 = conn0.getMetaData();
+2025-03-11 16:38:12.252329Z jdbc[3]: 
+/**/dbMeta1.getDatabaseProductName();
+2025-03-11 16:38:12.252720Z jdbc[3]: 
+/**/dbMeta1.getDatabaseProductVersion();
+2025-03-11 16:38:12.254523Z jdbc[3]: 
+/**/dbMeta1.getDatabaseMajorVersion();
+2025-03-11 16:38:12.254523Z jdbc[3]: 
+/**/dbMeta1.getDatabaseMinorVersion();
+2025-03-11 16:38:12.254523Z jdbc[3]: 
+/**/dbMeta1.getDatabaseProductVersion();
+2025-03-11 16:38:12.254523Z jdbc[3]: 
+/**/dbMeta1.getDatabaseMajorVersion();
+2025-03-11 16:38:12.255069Z jdbc[3]: 
+/**/dbMeta1.getDatabaseMinorVersion();
+2025-03-11 16:38:12.255630Z jdbc[3]: 
+/**/dbMeta1.getDriverName();
+2025-03-11 16:38:12.255630Z jdbc[3]: 
+/**/dbMeta1.getDriverMajorVersion();
+2025-03-11 16:38:12.255630Z jdbc[3]: 
+/**/dbMeta1.getDriverMinorVersion();
+2025-03-11 16:38:12.256172Z jdbc[3]: 
+/**/dbMeta1.getSQLKeywords();
+2025-03-11 16:38:12.296270Z jdbc[3]: 
+/**/dbMeta1.supportsCatalogsInTableDefinitions();
+2025-03-11 16:38:12.296270Z jdbc[3]: 
+/**/dbMeta1.supportsSchemasInTableDefinitions();
+2025-03-11 16:38:12.301771Z jdbc[3]: 
+/**/dbMeta1.storesLowerCaseIdentifiers();
+2025-03-11 16:38:12.303788Z jdbc[3]: 
+/**/dbMeta1.storesUpperCaseIdentifiers();
+2025-03-11 16:38:12.304782Z jdbc[3]: 
+/**/dbMeta1.storesMixedCaseIdentifiers();
+2025-03-11 16:38:12.304782Z jdbc[3]: 
+/**/dbMeta1.storesUpperCaseIdentifiers();
+2025-03-11 16:38:12.304782Z jdbc[3]: 
+/**/dbMeta1.storesLowerCaseQuotedIdentifiers();
+2025-03-11 16:38:12.304782Z jdbc[3]: 
+/**/dbMeta1.storesUpperCaseQuotedIdentifiers();
+2025-03-11 16:38:12.304782Z jdbc[3]: 
+/**/dbMeta1.storesMixedCaseQuotedIdentifiers();
+2025-03-11 16:38:12.310011Z jdbc[3]: 
+/**/conn0.getCatalog();
+2025-03-11 16:38:12.328210Z jdbc[3]: 
+/*SQL #:1*/CALL DATABASE();
+2025-03-11 16:38:12.329208Z jdbc[3]: 
+/**/dbMeta1.supportsNamedParameters();
+2025-03-11 16:38:12.330220Z jdbc[3]: 
+/**/dbMeta1.supportsResultSetType(1004);
+2025-03-11 16:38:12.331208Z jdbc[3]: 
+/**/dbMeta1.supportsGetGeneratedKeys();
+2025-03-11 16:38:12.331208Z jdbc[3]: 
+/**/dbMeta1.supportsBatchUpdates();
+2025-03-11 16:38:12.331208Z jdbc[3]: 
+/**/dbMeta1.dataDefinitionIgnoredInTransactions();
+2025-03-11 16:38:12.331208Z jdbc[3]: 
+/**/dbMeta1.dataDefinitionCausesTransactionCommit();
+2025-03-11 16:38:12.331208Z jdbc[3]: 
+/**/dbMeta1.getSQLStateType();
+2025-03-11 16:38:12.333207Z jdbc[3]: 
+/**/conn0.getSchema();
+2025-03-11 16:38:12.333207Z jdbc[3]: 
+/**/conn0.getSchema();
+2025-03-11 16:38:12.334215Z jdbc[3]: 
+/**/dbMeta1.supportsNamedParameters();
+2025-03-11 16:38:12.336206Z jdbc[3]: 
+/**/dbMeta1.getCatalogSeparator();
+2025-03-11 16:38:12.336206Z jdbc[3]: 
+/**/dbMeta1.isCatalogAtStart();
+2025-03-11 16:38:12.338210Z jdbc[3]: 
+/**/DatabaseMetaData dbMeta2 = conn0.getMetaData();
+2025-03-11 16:38:12.338210Z jdbc[3]: 
+/**/dbMeta2.getJDBCMajorVersion();
+2025-03-11 16:38:12.339208Z jdbc[3]: 
+/**/Clob clob0 = conn0.createClob();
+2025-03-11 16:38:12.341728Z jdbc[3]: 
+/**/clob0.free();
+2025-03-11 16:38:12.342728Z jdbc[3]: 
+/**/NClob clob1 = conn0.createNClob();
+2025-03-11 16:38:12.342728Z jdbc[3]: 
+/**/clob1.free();
+2025-03-11 16:38:12.342728Z jdbc[3]: 
+/**/conn0.clearWarnings();
+2025-03-11 16:38:14.141149Z jdbc[3]: 
+/**/conn0.isValid(5);
+2025-03-11 16:38:14.142165Z jdbc[3]: 
+/**/conn0.getTransactionIsolation();
+2025-03-11 16:38:14.143162Z jdbc[3]: 
+/**/Statement stat0 = conn0.createStatement();
+2025-03-11 16:38:14.149172Z jdbc[3]: 
+/**/stat0.execute("SELECT 1");
+2025-03-11 16:38:14.170859Z jdbc[3]: Plan       : calculate cost for plan [DUAL:0:org.h2.table.DualTable@7ba623d1]
+2025-03-11 16:38:14.170859Z jdbc[3]: Plan       :   for table filter DUAL:0:org.h2.table.DualTable@7ba623d1
+2025-03-11 16:38:14.172864Z jdbc[3]: Table      :     potential plan item cost 1 index dual index
+2025-03-11 16:38:14.173861Z jdbc[3]: Plan       :   best plan item cost 1 index dual index
+2025-03-11 16:38:14.173861Z jdbc[3]: Plan       : plan cost 2
+2025-03-11 16:38:14.176867Z jdbc[3]: 
+/*SQL #:1 t:1*/SELECT 1;
+2025-03-11 16:38:14.186497Z jdbc[3]: 
+/**/stat0.close();
+2025-03-11 16:38:14.186497Z jdbc[3]: 
+/**/conn0.clearWarnings();
+2025-03-11 16:38:31.590271Z database: closing C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2 from shutdown hook
+2025-03-11 16:38:31.590793Z lock: 3 shared read unlock SYS 
+2025-03-11 16:38:31.591330Z database: disconnecting session #3
+2025-03-11 16:38:31.591330Z database: disconnected session #3
+2025-03-11 16:38:31.591330Z lock: 4 shared read unlock SYS 
+2025-03-11 16:38:31.591330Z database: disconnecting session #4
+2025-03-11 16:38:31.591330Z database: disconnected session #4
+2025-03-11 16:38:31.591330Z lock: 5 shared read unlock SYS 
+2025-03-11 16:38:31.591856Z database: disconnecting session #5
+2025-03-11 16:38:31.591856Z database: disconnected session #5
+2025-03-11 16:38:31.591856Z lock: 6 shared read unlock SYS 
+2025-03-11 16:38:31.591856Z database: disconnecting session #6
+2025-03-11 16:38:31.591856Z database: disconnected session #6
+2025-03-11 16:38:31.591856Z lock: 7 shared read unlock SYS 
+2025-03-11 16:38:31.591856Z database: disconnecting session #7
+2025-03-11 16:38:31.592394Z database: disconnected session #7
+2025-03-11 16:38:31.592512Z lock: 8 shared read unlock SYS 
+2025-03-11 16:38:31.592512Z database: disconnecting session #8
+2025-03-11 16:38:31.592512Z database: disconnected session #8
+2025-03-11 16:38:31.592512Z lock: 9 shared read unlock SYS 
+2025-03-11 16:38:31.592512Z database: disconnecting session #9
+2025-03-11 16:38:31.592512Z database: disconnected session #9
+2025-03-11 16:38:31.592512Z lock: 10 shared read unlock SYS 
+2025-03-11 16:38:31.592512Z database: disconnecting session #10
+2025-03-11 16:38:31.593035Z database: disconnected session #10
+2025-03-11 16:38:31.593035Z lock: 11 shared read unlock SYS 
+2025-03-11 16:38:31.593035Z database: disconnecting session #11
+2025-03-11 16:38:31.593035Z database: disconnected session #11
+2025-03-11 16:38:31.593035Z lock: 12 shared read unlock SYS 
+2025-03-11 16:38:31.593035Z database: disconnecting session #12
+2025-03-11 16:38:31.593568Z database: disconnected session #12
+2025-03-11 16:38:31.593568Z database: closing C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2
+2025-03-11 16:38:31.593568Z lock: 2 shared read unlock SYS 
+2025-03-11 16:38:31.593568Z lock: 1 shared read unlock SYS 
+2025-03-11 16:38:31.602167Z jdbc[3]: 
+/**/conn0.isClosed();
+2025-03-11 16:38:31.602167Z jdbc[3]: 
+/**/conn0.close();
+2025-03-11 16:38:31.602167Z jdbc[3]: 
+/**/conn0.close();
+2025-03-11 16:38:31.602167Z jdbc[4]: 
+/**/conn1.isClosed();
+2025-03-11 16:38:31.602167Z jdbc[4]: 
+/**/conn1.close();
+2025-03-11 16:38:31.602167Z jdbc[4]: 
+/**/conn1.close();
+2025-03-11 16:38:31.602167Z jdbc[5]: 
+/**/conn2.isClosed();
+2025-03-11 16:38:31.602167Z jdbc[5]: 
+/**/conn2.close();
+2025-03-11 16:38:31.602167Z jdbc[5]: 
+/**/conn2.close();
+2025-03-11 16:38:31.602167Z jdbc[6]: 
+/**/conn3.isClosed();
+2025-03-11 16:38:31.602167Z jdbc[6]: 
+/**/conn3.close();
+2025-03-11 16:38:31.602167Z jdbc[6]: 
+/**/conn3.close();
+2025-03-11 16:38:31.602167Z jdbc[7]: 
+/**/conn4.isClosed();
+2025-03-11 16:38:31.602167Z jdbc[7]: 
+/**/conn4.close();
+2025-03-11 16:38:31.602167Z jdbc[7]: 
+/**/conn4.close();
+2025-03-11 16:38:31.602167Z jdbc[8]: 
+/**/conn5.isClosed();
+2025-03-11 16:38:31.602167Z jdbc[8]: 
+/**/conn5.close();
+2025-03-11 16:38:31.610268Z jdbc[8]: 
+/**/conn5.close();
+2025-03-11 16:38:31.610268Z jdbc[9]: 
+/**/conn6.isClosed();
+2025-03-11 16:38:31.610268Z jdbc[9]: 
+/**/conn6.close();
+2025-03-11 16:38:31.610268Z jdbc[9]: 
+/**/conn6.close();
+2025-03-11 16:38:31.610268Z jdbc[10]: 
+/**/conn7.isClosed();
+2025-03-11 16:38:31.610268Z jdbc[10]: 
+/**/conn7.close();
+2025-03-11 16:38:31.610268Z jdbc[10]: 
+/**/conn7.close();
+2025-03-11 16:38:31.610268Z jdbc[11]: 
+/**/conn8.isClosed();
+2025-03-11 16:38:31.610268Z jdbc[11]: 
+/**/conn8.close();
+2025-03-11 16:38:31.610268Z jdbc[11]: 
+/**/conn8.close();
+2025-03-11 16:38:31.610268Z jdbc[12]: 
+/**/conn9.isClosed();
+2025-03-11 16:38:31.610268Z jdbc[12]: 
+/**/conn9.close();
+2025-03-11 16:38:31.610268Z jdbc[12]: 
+/**/conn9.close();
+2025-03-11 16:38:31.643244Z database: closed
+2025-03-11 16:38:36.591086Z database: opening C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2 (build 232)
+2025-03-11 16:38:36.653569Z lock: 1 exclusive requesting for SYS 
+2025-03-11 16:38:36.653569Z lock: 1 exclusive added for SYS 
+2025-03-11 16:38:36.685385Z lock: 1 exclusive unlock SYS 
+2025-03-11 16:38:36.701120Z database: opened C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2
+2025-03-11 16:38:36.702937Z database: connecting session #3 to C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2
+2025-03-11 16:38:36.705944Z jdbc[3]: 
+/*SQL */SET TRACE_LEVEL_FILE 3;
+2025-03-11 16:38:36.706946Z jdbc[3]: 
+/**/Connection conn0 = DriverManager.getConnection("jdbc:h2:file:C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2;TRACE_LEVEL_FILE=3", "SA", "");
+2025-03-11 16:38:36.706946Z jdbc[3]: 
+/**/conn0.isReadOnly();
+2025-03-11 16:38:36.713072Z jdbc[3]: 
+/*SQL #:1*/CALL READONLY();
+2025-03-11 16:38:36.713072Z jdbc[3]: 
+/**/conn0.getAutoCommit();
+2025-03-11 16:38:36.716073Z jdbc[3]: 
+/**/conn0.isValid(1);
+2025-03-11 16:38:36.716073Z jdbc[3]: 
+/**/conn0.getTransactionIsolation();
+2025-03-11 16:38:36.716073Z jdbc[3]: 
+/**/conn0.getTransactionIsolation();
+2025-03-11 16:38:36.737849Z jdbc[3]: 
+/**/DatabaseMetaData dbMeta0 = conn0.getMetaData();
+2025-03-11 16:38:36.741848Z jdbc[3]: 
+/**/dbMeta0.getDatabaseProductName();
+2025-03-11 16:38:36.741848Z jdbc[3]: 
+/**/dbMeta0.getURL();
+2025-03-11 16:38:36.747852Z jdbc[3]: 
+/**/conn0.clearWarnings();
+2025-03-11 16:38:36.823368Z database: connecting session #4 to C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2
+2025-03-11 16:38:36.824372Z jdbc[4]: 
+/*SQL */SET TRACE_LEVEL_FILE 3;
+2025-03-11 16:38:36.824372Z jdbc[4]: 
+/**/Connection conn1 = DriverManager.getConnection("jdbc:h2:file:C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2;TRACE_LEVEL_FILE=3", "SA", "");
+2025-03-11 16:38:36.824372Z jdbc[4]: 
+/**/conn1.isReadOnly();
+2025-03-11 16:38:36.824372Z jdbc[4]: 
+/*SQL #:1*/CALL READONLY();
+2025-03-11 16:38:36.825367Z jdbc[4]: 
+/**/conn1.getAutoCommit();
+2025-03-11 16:38:36.857385Z database: connecting session #5 to C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2
+2025-03-11 16:38:36.857385Z jdbc[5]: 
+/*SQL */SET TRACE_LEVEL_FILE 3;
+2025-03-11 16:38:36.857385Z jdbc[5]: 
+/**/Connection conn2 = DriverManager.getConnection("jdbc:h2:file:C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2;TRACE_LEVEL_FILE=3", "SA", "");
+2025-03-11 16:38:36.857385Z jdbc[5]: 
+/**/conn2.isReadOnly();
+2025-03-11 16:38:36.857385Z jdbc[5]: 
+/*SQL #:1*/CALL READONLY();
+2025-03-11 16:38:36.857385Z jdbc[5]: 
+/**/conn2.getAutoCommit();
+2025-03-11 16:38:36.890171Z database: connecting session #6 to C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2
+2025-03-11 16:38:36.891171Z jdbc[6]: 
+/*SQL */SET TRACE_LEVEL_FILE 3;
+2025-03-11 16:38:36.891171Z jdbc[6]: 
+/**/Connection conn3 = DriverManager.getConnection("jdbc:h2:file:C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2;TRACE_LEVEL_FILE=3", "SA", "");
+2025-03-11 16:38:36.891171Z jdbc[6]: 
+/**/conn3.isReadOnly();
+2025-03-11 16:38:36.891171Z jdbc[6]: 
+/*SQL #:1*/CALL READONLY();
+2025-03-11 16:38:36.891171Z jdbc[6]: 
+/**/conn3.getAutoCommit();
+2025-03-11 16:38:36.923476Z database: connecting session #7 to C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2
+2025-03-11 16:38:36.924480Z jdbc[7]: 
+/*SQL */SET TRACE_LEVEL_FILE 3;
+2025-03-11 16:38:36.924480Z jdbc[7]: 
+/**/Connection conn4 = DriverManager.getConnection("jdbc:h2:file:C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2;TRACE_LEVEL_FILE=3", "SA", "");
+2025-03-11 16:38:36.924480Z jdbc[7]: 
+/**/conn4.isReadOnly();
+2025-03-11 16:38:36.924480Z jdbc[7]: 
+/*SQL #:1*/CALL READONLY();
+2025-03-11 16:38:36.924480Z jdbc[7]: 
+/**/conn4.getAutoCommit();
+2025-03-11 16:38:36.956219Z database: connecting session #8 to C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2
+2025-03-11 16:38:36.956219Z jdbc[8]: 
+/*SQL */SET TRACE_LEVEL_FILE 3;
+2025-03-11 16:38:36.956219Z jdbc[8]: 
+/**/Connection conn5 = DriverManager.getConnection("jdbc:h2:file:C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2;TRACE_LEVEL_FILE=3", "SA", "");
+2025-03-11 16:38:36.956219Z jdbc[8]: 
+/**/conn5.isReadOnly();
+2025-03-11 16:38:36.956219Z jdbc[8]: 
+/*SQL #:1*/CALL READONLY();
+2025-03-11 16:38:36.957284Z jdbc[8]: 
+/**/conn5.getAutoCommit();
+2025-03-11 16:38:36.989097Z database: connecting session #9 to C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2
+2025-03-11 16:38:36.989097Z jdbc[9]: 
+/*SQL */SET TRACE_LEVEL_FILE 3;
+2025-03-11 16:38:36.989097Z jdbc[9]: 
+/**/Connection conn6 = DriverManager.getConnection("jdbc:h2:file:C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2;TRACE_LEVEL_FILE=3", "SA", "");
+2025-03-11 16:38:36.989097Z jdbc[9]: 
+/**/conn6.isReadOnly();
+2025-03-11 16:38:36.989097Z jdbc[9]: 
+/*SQL #:1*/CALL READONLY();
+2025-03-11 16:38:36.990100Z jdbc[9]: 
+/**/conn6.getAutoCommit();
+2025-03-11 16:38:37.021458Z database: connecting session #10 to C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2
+2025-03-11 16:38:37.022685Z jdbc[10]: 
+/*SQL */SET TRACE_LEVEL_FILE 3;
+2025-03-11 16:38:37.022685Z jdbc[10]: 
+/**/Connection conn7 = DriverManager.getConnection("jdbc:h2:file:C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2;TRACE_LEVEL_FILE=3", "SA", "");
+2025-03-11 16:38:37.022685Z jdbc[10]: 
+/**/conn7.isReadOnly();
+2025-03-11 16:38:37.022685Z jdbc[10]: 
+/*SQL #:1*/CALL READONLY();
+2025-03-11 16:38:37.022685Z jdbc[10]: 
+/**/conn7.getAutoCommit();
+2025-03-11 16:38:37.054864Z database: connecting session #11 to C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2
+2025-03-11 16:38:37.055865Z jdbc[11]: 
+/*SQL */SET TRACE_LEVEL_FILE 3;
+2025-03-11 16:38:37.055865Z jdbc[11]: 
+/**/Connection conn8 = DriverManager.getConnection("jdbc:h2:file:C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2;TRACE_LEVEL_FILE=3", "SA", "");
+2025-03-11 16:38:37.055865Z jdbc[11]: 
+/**/conn8.isReadOnly();
+2025-03-11 16:38:37.055865Z jdbc[11]: 
+/*SQL #:1*/CALL READONLY();
+2025-03-11 16:38:37.055865Z jdbc[11]: 
+/**/conn8.getAutoCommit();
+2025-03-11 16:38:37.088485Z database: connecting session #12 to C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2
+2025-03-11 16:38:37.088485Z jdbc[12]: 
+/*SQL */SET TRACE_LEVEL_FILE 3;
+2025-03-11 16:38:37.088485Z jdbc[12]: 
+/**/Connection conn9 = DriverManager.getConnection("jdbc:h2:file:C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2;TRACE_LEVEL_FILE=3", "SA", "");
+2025-03-11 16:38:37.088485Z jdbc[12]: 
+/**/conn9.isReadOnly();
+2025-03-11 16:38:37.088485Z jdbc[12]: 
+/*SQL #:1*/CALL READONLY();
+2025-03-11 16:38:37.089468Z jdbc[12]: 
+/**/conn9.getAutoCommit();
+2025-03-11 16:38:37.329197Z jdbc[3]: 
+/**/conn0.isValid(5);
+2025-03-11 16:38:37.330207Z jdbc[3]: 
+/**/conn0.getTransactionIsolation();
+2025-03-11 16:38:37.330207Z jdbc[3]: 
+/**/DatabaseMetaData dbMeta1 = conn0.getMetaData();
+2025-03-11 16:38:37.331208Z jdbc[3]: 
+/**/dbMeta1.getDatabaseProductName();
+2025-03-11 16:38:37.331208Z jdbc[3]: 
+/**/dbMeta1.getDatabaseProductVersion();
+2025-03-11 16:38:37.332204Z jdbc[3]: 
+/**/dbMeta1.getDatabaseMajorVersion();
+2025-03-11 16:38:37.332204Z jdbc[3]: 
+/**/dbMeta1.getDatabaseMinorVersion();
+2025-03-11 16:38:37.332204Z jdbc[3]: 
+/**/dbMeta1.getDatabaseProductVersion();
+2025-03-11 16:38:37.333204Z jdbc[3]: 
+/**/dbMeta1.getDatabaseMajorVersion();
+2025-03-11 16:38:37.333204Z jdbc[3]: 
+/**/dbMeta1.getDatabaseMinorVersion();
+2025-03-11 16:38:37.333204Z jdbc[3]: 
+/**/dbMeta1.getDriverName();
+2025-03-11 16:38:37.333204Z jdbc[3]: 
+/**/dbMeta1.getDriverMajorVersion();
+2025-03-11 16:38:37.333204Z jdbc[3]: 
+/**/dbMeta1.getDriverMinorVersion();
+2025-03-11 16:38:37.333204Z jdbc[3]: 
+/**/dbMeta1.getSQLKeywords();
+2025-03-11 16:38:37.359475Z jdbc[3]: 
+/**/dbMeta1.supportsCatalogsInTableDefinitions();
+2025-03-11 16:38:37.359475Z jdbc[3]: 
+/**/dbMeta1.supportsSchemasInTableDefinitions();
+2025-03-11 16:38:37.361477Z jdbc[3]: 
+/**/dbMeta1.storesLowerCaseIdentifiers();
+2025-03-11 16:38:37.361477Z jdbc[3]: 
+/**/dbMeta1.storesUpperCaseIdentifiers();
+2025-03-11 16:38:37.361477Z jdbc[3]: 
+/**/dbMeta1.storesMixedCaseIdentifiers();
+2025-03-11 16:38:37.361477Z jdbc[3]: 
+/**/dbMeta1.storesUpperCaseIdentifiers();
+2025-03-11 16:38:37.361477Z jdbc[3]: 
+/**/dbMeta1.storesLowerCaseQuotedIdentifiers();
+2025-03-11 16:38:37.361477Z jdbc[3]: 
+/**/dbMeta1.storesUpperCaseQuotedIdentifiers();
+2025-03-11 16:38:37.361477Z jdbc[3]: 
+/**/dbMeta1.storesMixedCaseQuotedIdentifiers();
+2025-03-11 16:38:37.363475Z jdbc[3]: 
+/**/conn0.getCatalog();
+2025-03-11 16:38:37.368477Z jdbc[3]: 
+/*SQL #:1*/CALL DATABASE();
+2025-03-11 16:38:37.368477Z jdbc[3]: 
+/**/dbMeta1.supportsNamedParameters();
+2025-03-11 16:38:37.368477Z jdbc[3]: 
+/**/dbMeta1.supportsResultSetType(1004);
+2025-03-11 16:38:37.368477Z jdbc[3]: 
+/**/dbMeta1.supportsGetGeneratedKeys();
+2025-03-11 16:38:37.369477Z jdbc[3]: 
+/**/dbMeta1.supportsBatchUpdates();
+2025-03-11 16:38:37.369477Z jdbc[3]: 
+/**/dbMeta1.dataDefinitionIgnoredInTransactions();
+2025-03-11 16:38:37.369477Z jdbc[3]: 
+/**/dbMeta1.dataDefinitionCausesTransactionCommit();
+2025-03-11 16:38:37.369477Z jdbc[3]: 
+/**/dbMeta1.getSQLStateType();
+2025-03-11 16:38:37.374636Z jdbc[3]: 
+/**/conn0.getSchema();
+2025-03-11 16:38:37.375639Z jdbc[3]: 
+/**/conn0.getSchema();
+2025-03-11 16:38:37.375639Z jdbc[3]: 
+/**/dbMeta1.supportsNamedParameters();
+2025-03-11 16:38:37.377928Z jdbc[3]: 
+/**/dbMeta1.getCatalogSeparator();
+2025-03-11 16:38:37.377928Z jdbc[3]: 
+/**/dbMeta1.isCatalogAtStart();
+2025-03-11 16:38:37.379930Z jdbc[3]: 
+/**/DatabaseMetaData dbMeta2 = conn0.getMetaData();
+2025-03-11 16:38:37.379930Z jdbc[3]: 
+/**/dbMeta2.getJDBCMajorVersion();
+2025-03-11 16:38:37.379930Z jdbc[3]: 
+/**/Clob clob0 = conn0.createClob();
+2025-03-11 16:38:37.382205Z jdbc[3]: 
+/**/clob0.free();
+2025-03-11 16:38:37.382205Z jdbc[3]: 
+/**/NClob clob1 = conn0.createNClob();
+2025-03-11 16:38:37.382205Z jdbc[3]: 
+/**/clob1.free();
+2025-03-11 16:38:37.382205Z jdbc[3]: 
+/**/conn0.clearWarnings();
+2025-03-11 16:38:38.872525Z jdbc[3]: 
+/**/conn0.isValid(5);
+2025-03-11 16:38:38.872525Z jdbc[3]: 
+/**/conn0.getTransactionIsolation();
+2025-03-11 16:38:38.872525Z jdbc[3]: 
+/**/DatabaseMetaData dbMeta3 = conn0.getMetaData();
+2025-03-11 16:38:38.872525Z jdbc[3]: 
+/**/dbMeta3.getURL();
+2025-03-11 16:38:38.872525Z jdbc[3]: 
+/**/conn0.clearWarnings();
+2025-03-11 16:38:38.990960Z jdbc[3]: 
+/**/Statement stat0 = conn0.createStatement();
+2025-03-11 16:38:38.993968Z jdbc[3]: 
+/**/stat0.execute("SELECT 1");
+2025-03-11 16:38:39.009213Z jdbc[3]: Plan       : calculate cost for plan [DUAL:0:org.h2.table.DualTable@46146832]
+2025-03-11 16:38:39.009213Z jdbc[3]: Plan       :   for table filter DUAL:0:org.h2.table.DualTable@46146832
+2025-03-11 16:38:39.011217Z jdbc[3]: Table      :     potential plan item cost 1 index dual index
+2025-03-11 16:38:39.012218Z jdbc[3]: Plan       :   best plan item cost 1 index dual index
+2025-03-11 16:38:39.012218Z jdbc[3]: Plan       : plan cost 2
+2025-03-11 16:38:39.016213Z jdbc[3]: 
+/*SQL #:1 t:3*/SELECT 1;
+2025-03-11 16:38:39.022223Z jdbc[3]: 
+/**/stat0.close();
+2025-03-11 16:38:39.022223Z jdbc[3]: 
+/**/conn0.clearWarnings();
+2025-03-11 16:38:48.828023Z database: closing C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2 from shutdown hook
+2025-03-11 16:38:48.828023Z lock: 3 shared read unlock SYS 
+2025-03-11 16:38:48.829090Z database: disconnecting session #3
+2025-03-11 16:38:48.829090Z database: disconnected session #3
+2025-03-11 16:38:48.829090Z lock: 4 shared read unlock SYS 
+2025-03-11 16:38:48.829090Z database: disconnecting session #4
+2025-03-11 16:38:48.829090Z database: disconnected session #4
+2025-03-11 16:38:48.829090Z lock: 5 shared read unlock SYS 
+2025-03-11 16:38:48.829090Z database: disconnecting session #5
+2025-03-11 16:38:48.829090Z database: disconnected session #5
+2025-03-11 16:38:48.830235Z lock: 6 shared read unlock SYS 
+2025-03-11 16:38:48.830235Z database: disconnecting session #6
+2025-03-11 16:38:48.830235Z database: disconnected session #6
+2025-03-11 16:38:48.830235Z lock: 7 shared read unlock SYS 
+2025-03-11 16:38:48.830235Z database: disconnecting session #7
+2025-03-11 16:38:48.830235Z database: disconnected session #7
+2025-03-11 16:38:48.830235Z lock: 8 shared read unlock SYS 
+2025-03-11 16:38:48.830235Z database: disconnecting session #8
+2025-03-11 16:38:48.830235Z database: disconnected session #8
+2025-03-11 16:38:48.830235Z lock: 9 shared read unlock SYS 
+2025-03-11 16:38:48.831247Z database: disconnecting session #9
+2025-03-11 16:38:48.831247Z database: disconnected session #9
+2025-03-11 16:38:48.831247Z lock: 10 shared read unlock SYS 
+2025-03-11 16:38:48.831247Z database: disconnecting session #10
+2025-03-11 16:38:48.831247Z database: disconnected session #10
+2025-03-11 16:38:48.831247Z lock: 11 shared read unlock SYS 
+2025-03-11 16:38:48.831247Z database: disconnecting session #11
+2025-03-11 16:38:48.831247Z database: disconnected session #11
+2025-03-11 16:38:48.831247Z lock: 12 shared read unlock SYS 
+2025-03-11 16:38:48.831247Z database: disconnecting session #12
+2025-03-11 16:38:48.831247Z database: disconnected session #12
+2025-03-11 16:38:48.831247Z database: closing C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2
+2025-03-11 16:38:48.831247Z lock: 2 shared read unlock SYS 
+2025-03-11 16:38:48.832246Z lock: 1 shared read unlock SYS 
+2025-03-11 16:38:48.850188Z jdbc[3]: 
+/**/conn0.isClosed();
+2025-03-11 16:38:48.851162Z jdbc[3]: 
+/**/conn0.close();
+2025-03-11 16:38:48.851162Z jdbc[3]: 
+/**/conn0.close();
+2025-03-11 16:38:48.851162Z jdbc[4]: 
+/**/conn1.isClosed();
+2025-03-11 16:38:48.851162Z jdbc[4]: 
+/**/conn1.close();
+2025-03-11 16:38:48.851162Z jdbc[4]: 
+/**/conn1.close();
+2025-03-11 16:38:48.851162Z jdbc[5]: 
+/**/conn2.isClosed();
+2025-03-11 16:38:48.851162Z jdbc[5]: 
+/**/conn2.close();
+2025-03-11 16:38:48.851162Z jdbc[5]: 
+/**/conn2.close();
+2025-03-11 16:38:48.851162Z jdbc[6]: 
+/**/conn3.isClosed();
+2025-03-11 16:38:48.851162Z jdbc[6]: 
+/**/conn3.close();
+2025-03-11 16:38:48.851162Z jdbc[6]: 
+/**/conn3.close();
+2025-03-11 16:38:48.851162Z jdbc[7]: 
+/**/conn4.isClosed();
+2025-03-11 16:38:48.851162Z jdbc[7]: 
+/**/conn4.close();
+2025-03-11 16:38:48.852154Z jdbc[7]: 
+/**/conn4.close();
+2025-03-11 16:38:48.852154Z jdbc[8]: 
+/**/conn5.isClosed();
+2025-03-11 16:38:48.852154Z jdbc[8]: 
+/**/conn5.close();
+2025-03-11 16:38:48.852154Z jdbc[8]: 
+/**/conn5.close();
+2025-03-11 16:38:48.852154Z jdbc[9]: 
+/**/conn6.isClosed();
+2025-03-11 16:38:48.852154Z jdbc[9]: 
+/**/conn6.close();
+2025-03-11 16:38:48.852154Z jdbc[9]: 
+/**/conn6.close();
+2025-03-11 16:38:48.852154Z jdbc[10]: 
+/**/conn7.isClosed();
+2025-03-11 16:38:48.853519Z jdbc[10]: 
+/**/conn7.close();
+2025-03-11 16:38:48.853519Z jdbc[10]: 
+/**/conn7.close();
+2025-03-11 16:38:48.853519Z jdbc[11]: 
+/**/conn8.isClosed();
+2025-03-11 16:38:48.853519Z jdbc[11]: 
+/**/conn8.close();
+2025-03-11 16:38:48.853519Z jdbc[11]: 
+/**/conn8.close();
+2025-03-11 16:38:48.853519Z jdbc[12]: 
+/**/conn9.isClosed();
+2025-03-11 16:38:48.853519Z jdbc[12]: 
+/**/conn9.close();
+2025-03-11 16:38:48.853519Z jdbc[12]: 
+/**/conn9.close();
+2025-03-11 16:38:48.857531Z database: closed
+2025-03-12 21:03:54.412313Z database: flush
+org.h2.message.DbException: Error General : "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2.mv.db [2.3.232/7]"
+General error: "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2.mv.db [2.3.232/7]" [50000-232]
+	at org.h2.message.DbException.get(DbException.java:212)
+	at org.h2.message.DbException.convert(DbException.java:407)
+	at org.h2.mvstore.db.Store.lambda$new$0(Store.java:122)
+	at org.h2.mvstore.MVStore.handleException(MVStore.java:1546)
+	at org.h2.mvstore.MVStore.panic(MVStore.java:371)
+	at org.h2.mvstore.MVStore.<init>(MVStore.java:291)
+	at org.h2.mvstore.MVStore$Builder.open(MVStore.java:2035)
+	at org.h2.mvstore.db.Store.<init>(Store.java:133)
+	at org.h2.engine.Database.<init>(Database.java:326)
+	at org.h2.engine.Engine.openSession(Engine.java:92)
+	at org.h2.engine.Engine.openSession(Engine.java:222)
+	at org.h2.engine.Engine.createSession(Engine.java:201)
+	at org.h2.engine.SessionRemote.connectEmbeddedOrServer(SessionRemote.java:344)
+	at org.h2.jdbc.JdbcConnection.<init>(JdbcConnection.java:124)
+	at org.h2.Driver.connect(Driver.java:59)
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:137)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:360)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:202)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:461)
+	at com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:550)
+	at com.zaxxer.hikari.pool.HikariPool.<init>(HikariPool.java:98)
+	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:111)
+	at org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:160)
+	at org.springframework.jdbc.datasource.DataSourceUtils.doGetConnection(DataSourceUtils.java:118)
+	at org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:81)
+	at org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:342)
+	at org.springframework.boot.jdbc.EmbeddedDatabaseConnection.isEmbedded(EmbeddedDatabaseConnection.java:168)
+	at org.springframework.boot.autoconfigure.orm.jpa.HibernateDefaultDdlAutoProvider.getDefaultDdlAuto(HibernateDefaultDdlAutoProvider.java:42)
+	at org.springframework.boot.autoconfigure.orm.jpa.HibernateJpaConfiguration.lambda$getVendorProperties$1(HibernateJpaConfiguration.java:142)
+	at org.springframework.boot.autoconfigure.orm.jpa.HibernateSettings.getDdlAuto(HibernateSettings.java:41)
+	at org.springframework.boot.autoconfigure.orm.jpa.HibernateProperties.determineDdlAuto(HibernateProperties.java:120)
+	at org.springframework.boot.autoconfigure.orm.jpa.HibernateProperties.getAdditionalProperties(HibernateProperties.java:89)
+	at org.springframework.boot.autoconfigure.orm.jpa.HibernateProperties.determineHibernateProperties(HibernateProperties.java:82)
+	at org.springframework.boot.autoconfigure.orm.jpa.HibernateJpaConfiguration.getVendorProperties(HibernateJpaConfiguration.java:143)
+	at org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration.buildJpaProperties(JpaBaseConfiguration.java:131)
+	at org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration.entityManagerFactoryBuilder(JpaBaseConfiguration.java:123)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.lambda$instantiate$0(SimpleInstantiationStrategy.java:171)
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiateWithFactoryMethod(SimpleInstantiationStrategy.java:88)
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:168)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiate(ConstructorResolver.java:653)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:645)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1361)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1191)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:563)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:346)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202)
+	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:254)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1664)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1552)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:913)
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:791)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:546)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1361)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1191)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:563)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:346)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:207)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:970)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:627)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318)
+	at org.springframework.boot.test.context.SpringBootContextLoader.lambda$loadContext$3(SpringBootContextLoader.java:137)
+	at org.springframework.util.function.ThrowingSupplier.get(ThrowingSupplier.java:58)
+	at org.springframework.util.function.ThrowingSupplier.get(ThrowingSupplier.java:46)
+	at org.springframework.boot.SpringApplication.withHook(SpringApplication.java:1461)
+	at org.springframework.boot.test.context.SpringBootContextLoader$ContextLoaderHook.run(SpringBootContextLoader.java:553)
+	at org.springframework.boot.test.context.SpringBootContextLoader.loadContext(SpringBootContextLoader.java:137)
+	at org.springframework.boot.test.context.SpringBootContextLoader.loadContext(SpringBootContextLoader.java:108)
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContextInternal(DefaultCacheAwareContextLoaderDelegate.java:225)
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContext(DefaultCacheAwareContextLoaderDelegate.java:152)
+	at org.springframework.test.context.support.DefaultTestContext.getApplicationContext(DefaultTestContext.java:130)
+	at org.springframework.test.context.web.ServletTestExecutionListener.setUpRequestContextIfNecessary(ServletTestExecutionListener.java:200)
+	at org.springframework.test.context.web.ServletTestExecutionListener.prepareTestInstance(ServletTestExecutionListener.java:139)
+	at org.springframework.test.context.TestContextManager.prepareTestInstance(TestContextManager.java:260)
+	at org.springframework.test.context.junit.jupiter.SpringExtension.postProcessTestInstance(SpringExtension.java:160)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeTestInstancePostProcessors$11(ClassBasedTestDescriptor.java:378)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.executeAndMaskThrowable(ClassBasedTestDescriptor.java:383)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeTestInstancePostProcessors$12(ClassBasedTestDescriptor.java:378)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.invokeTestInstancePostProcessors(ClassBasedTestDescriptor.java:377)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$instantiateAndPostProcessTestInstance$7(ClassBasedTestDescriptor.java:290)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.instantiateAndPostProcessTestInstance(ClassBasedTestDescriptor.java:289)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$testInstancesProvider$5(ClassBasedTestDescriptor.java:279)
+	at java.base/java.util.Optional.orElseGet(Optional.java:364)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$testInstancesProvider$6(ClassBasedTestDescriptor.java:278)
+	at org.junit.jupiter.engine.execution.TestInstancesProvider.getTestInstances(TestInstancesProvider.java:31)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$prepare$1(TestMethodTestDescriptor.java:105)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.prepare(TestMethodTestDescriptor.java:104)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.prepare(TestMethodTestDescriptor.java:68)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$prepare$2(NodeTestTask.java:128)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.prepare(NodeTestTask.java:128)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:160)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:160)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.h2.jdbc.JdbcSQLNonTransientException: Error General : "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2.mv.db [2.3.232/7]"
+General error: "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2.mv.db [2.3.232/7]" [50000-232]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:566)
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
+	... 154 more
+Caused by: org.h2.mvstore.MVStoreException: The file is locked: C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2.mv.db [2.3.232/7]
+	at org.h2.mvstore.DataUtils.newMVStoreException(DataUtils.java:996)
+	at org.h2.mvstore.SingleFileStore.lockFileChannel(SingleFileStore.java:143)
+	at org.h2.mvstore.SingleFileStore.open(SingleFileStore.java:117)
+	at org.h2.mvstore.SingleFileStore.open(SingleFileStore.java:81)
+	at org.h2.mvstore.MVStore.<init>(MVStore.java:286)
+	... 148 more
+2025-03-12 21:03:56.512597Z database: flush
+org.h2.message.DbException: Error General : "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2.mv.db [2.3.232/7]"
+General error: "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2.mv.db [2.3.232/7]" [50000-232]
+	at org.h2.message.DbException.get(DbException.java:212)
+	at org.h2.message.DbException.convert(DbException.java:407)
+	at org.h2.mvstore.db.Store.lambda$new$0(Store.java:122)
+	at org.h2.mvstore.MVStore.handleException(MVStore.java:1546)
+	at org.h2.mvstore.MVStore.panic(MVStore.java:371)
+	at org.h2.mvstore.MVStore.<init>(MVStore.java:291)
+	at org.h2.mvstore.MVStore$Builder.open(MVStore.java:2035)
+	at org.h2.mvstore.db.Store.<init>(Store.java:133)
+	at org.h2.engine.Database.<init>(Database.java:326)
+	at org.h2.engine.Engine.openSession(Engine.java:92)
+	at org.h2.engine.Engine.openSession(Engine.java:222)
+	at org.h2.engine.Engine.createSession(Engine.java:201)
+	at org.h2.engine.SessionRemote.connectEmbeddedOrServer(SessionRemote.java:344)
+	at org.h2.jdbc.JdbcConnection.<init>(JdbcConnection.java:124)
+	at org.h2.Driver.connect(Driver.java:59)
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:137)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:360)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:202)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:461)
+	at com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:550)
+	at com.zaxxer.hikari.pool.HikariPool.<init>(HikariPool.java:98)
+	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:111)
+	at org.hibernate.engine.jdbc.connections.internal.DatasourceConnectionProviderImpl.getConnection(DatasourceConnectionProviderImpl.java:126)
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess.obtainConnection(JdbcEnvironmentInitiator.java:467)
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcIsolationDelegate.delegateWork(JdbcIsolationDelegate.java:61)
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.getJdbcEnvironmentUsingJdbcMetadata(JdbcEnvironmentInitiator.java:320)
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:129)
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:81)
+	at org.hibernate.boot.registry.internal.StandardServiceRegistryImpl.initiateService(StandardServiceRegistryImpl.java:130)
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.createService(AbstractServiceRegistryImpl.java:263)
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.initializeService(AbstractServiceRegistryImpl.java:238)
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.getService(AbstractServiceRegistryImpl.java:215)
+	at org.hibernate.boot.model.relational.Database.<init>(Database.java:45)
+	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.getDatabase(InFlightMetadataCollectorImpl.java:226)
+	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.<init>(InFlightMetadataCollectorImpl.java:194)
+	at org.hibernate.boot.model.process.spi.MetadataBuildingProcess.complete(MetadataBuildingProcess.java:171)
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.metadata(EntityManagerFactoryBuilderImpl.java:1442)
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1513)
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:66)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:390)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:419)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:400)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:366)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1859)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1808)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:601)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:346)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:207)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:970)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:627)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318)
+	at org.springframework.boot.test.context.SpringBootContextLoader.lambda$loadContext$3(SpringBootContextLoader.java:137)
+	at org.springframework.util.function.ThrowingSupplier.get(ThrowingSupplier.java:58)
+	at org.springframework.util.function.ThrowingSupplier.get(ThrowingSupplier.java:46)
+	at org.springframework.boot.SpringApplication.withHook(SpringApplication.java:1461)
+	at org.springframework.boot.test.context.SpringBootContextLoader$ContextLoaderHook.run(SpringBootContextLoader.java:553)
+	at org.springframework.boot.test.context.SpringBootContextLoader.loadContext(SpringBootContextLoader.java:137)
+	at org.springframework.boot.test.context.SpringBootContextLoader.loadContext(SpringBootContextLoader.java:108)
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContextInternal(DefaultCacheAwareContextLoaderDelegate.java:225)
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContext(DefaultCacheAwareContextLoaderDelegate.java:152)
+	at org.springframework.test.context.support.DefaultTestContext.getApplicationContext(DefaultTestContext.java:130)
+	at org.springframework.test.context.web.ServletTestExecutionListener.setUpRequestContextIfNecessary(ServletTestExecutionListener.java:200)
+	at org.springframework.test.context.web.ServletTestExecutionListener.prepareTestInstance(ServletTestExecutionListener.java:139)
+	at org.springframework.test.context.TestContextManager.prepareTestInstance(TestContextManager.java:260)
+	at org.springframework.test.context.junit.jupiter.SpringExtension.postProcessTestInstance(SpringExtension.java:160)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeTestInstancePostProcessors$11(ClassBasedTestDescriptor.java:378)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.executeAndMaskThrowable(ClassBasedTestDescriptor.java:383)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeTestInstancePostProcessors$12(ClassBasedTestDescriptor.java:378)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.invokeTestInstancePostProcessors(ClassBasedTestDescriptor.java:377)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$instantiateAndPostProcessTestInstance$7(ClassBasedTestDescriptor.java:290)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.instantiateAndPostProcessTestInstance(ClassBasedTestDescriptor.java:289)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$testInstancesProvider$5(ClassBasedTestDescriptor.java:279)
+	at java.base/java.util.Optional.orElseGet(Optional.java:364)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$testInstancesProvider$6(ClassBasedTestDescriptor.java:278)
+	at org.junit.jupiter.engine.execution.TestInstancesProvider.getTestInstances(TestInstancesProvider.java:31)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$prepare$1(TestMethodTestDescriptor.java:105)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.prepare(TestMethodTestDescriptor.java:104)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.prepare(TestMethodTestDescriptor.java:68)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$prepare$2(NodeTestTask.java:128)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.prepare(NodeTestTask.java:128)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:160)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:160)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.h2.jdbc.JdbcSQLNonTransientException: Error General : "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2.mv.db [2.3.232/7]"
+General error: "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2.mv.db [2.3.232/7]" [50000-232]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:566)
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
+	... 140 more
+Caused by: org.h2.mvstore.MVStoreException: The file is locked: C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2.mv.db [2.3.232/7]
+	at org.h2.mvstore.DataUtils.newMVStoreException(DataUtils.java:996)
+	at org.h2.mvstore.SingleFileStore.lockFileChannel(SingleFileStore.java:143)
+	at org.h2.mvstore.SingleFileStore.open(SingleFileStore.java:117)
+	at org.h2.mvstore.SingleFileStore.open(SingleFileStore.java:81)
+	at org.h2.mvstore.MVStore.<init>(MVStore.java:286)
+	... 134 more
+2025-03-12 21:04:00.485703Z database: flush
+org.h2.message.DbException: Error General : "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2.mv.db [2.3.232/7]"
+General error: "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2.mv.db [2.3.232/7]" [50000-232]
+	at org.h2.message.DbException.get(DbException.java:212)
+	at org.h2.message.DbException.convert(DbException.java:407)
+	at org.h2.mvstore.db.Store.lambda$new$0(Store.java:122)
+	at org.h2.mvstore.MVStore.handleException(MVStore.java:1546)
+	at org.h2.mvstore.MVStore.panic(MVStore.java:371)
+	at org.h2.mvstore.MVStore.<init>(MVStore.java:291)
+	at org.h2.mvstore.MVStore$Builder.open(MVStore.java:2035)
+	at org.h2.mvstore.db.Store.<init>(Store.java:133)
+	at org.h2.engine.Database.<init>(Database.java:326)
+	at org.h2.engine.Engine.openSession(Engine.java:92)
+	at org.h2.engine.Engine.openSession(Engine.java:222)
+	at org.h2.engine.Engine.createSession(Engine.java:201)
+	at org.h2.engine.SessionRemote.connectEmbeddedOrServer(SessionRemote.java:344)
+	at org.h2.jdbc.JdbcConnection.<init>(JdbcConnection.java:124)
+	at org.h2.Driver.connect(Driver.java:59)
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:137)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:360)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:202)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:461)
+	at com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:550)
+	at com.zaxxer.hikari.pool.HikariPool.<init>(HikariPool.java:98)
+	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:111)
+	at org.springframework.boot.autoconfigure.h2.H2ConsoleAutoConfiguration$H2ConsoleLogger.getConnectionUrl(H2ConsoleAutoConfiguration.java:123)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.SortedOps$SizedRefSortingSink.end(SortedOps.java:357)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:510)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:575)
+	at java.base/java.util.stream.AbstractPipeline.evaluateToArrayNode(AbstractPipeline.java:260)
+	at java.base/java.util.stream.ReferencePipeline.toArray(ReferencePipeline.java:616)
+	at java.base/java.util.stream.ReferencePipeline.toArray(ReferencePipeline.java:622)
+	at java.base/java.util.stream.ReferencePipeline.toList(ReferencePipeline.java:627)
+	at org.springframework.boot.autoconfigure.h2.H2ConsoleAutoConfiguration$H2ConsoleLogger.getConnectionUrls(H2ConsoleAutoConfiguration.java:119)
+	at org.springframework.boot.autoconfigure.h2.H2ConsoleAutoConfiguration$H2ConsoleLogger.lambda$new$0(H2ConsoleAutoConfiguration.java:100)
+	at org.springframework.boot.autoconfigure.h2.H2ConsoleAutoConfiguration$H2ConsoleLogger.withThreadContextClassLoader(H2ConsoleAutoConfiguration.java:108)
+	at org.springframework.boot.autoconfigure.h2.H2ConsoleAutoConfiguration$H2ConsoleLogger.<init>(H2ConsoleAutoConfiguration.java:100)
+	at org.springframework.boot.autoconfigure.h2.H2ConsoleAutoConfiguration.h2ConsoleLogger(H2ConsoleAutoConfiguration.java:79)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.lambda$instantiate$0(SimpleInstantiationStrategy.java:171)
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiateWithFactoryMethod(SimpleInstantiationStrategy.java:88)
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:168)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiate(ConstructorResolver.java:653)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:645)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1361)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1191)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:563)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:346)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1155)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1121)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1056)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:987)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:627)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318)
+	at org.springframework.boot.test.context.SpringBootContextLoader.lambda$loadContext$3(SpringBootContextLoader.java:137)
+	at org.springframework.util.function.ThrowingSupplier.get(ThrowingSupplier.java:58)
+	at org.springframework.util.function.ThrowingSupplier.get(ThrowingSupplier.java:46)
+	at org.springframework.boot.SpringApplication.withHook(SpringApplication.java:1461)
+	at org.springframework.boot.test.context.SpringBootContextLoader$ContextLoaderHook.run(SpringBootContextLoader.java:553)
+	at org.springframework.boot.test.context.SpringBootContextLoader.loadContext(SpringBootContextLoader.java:137)
+	at org.springframework.boot.test.context.SpringBootContextLoader.loadContext(SpringBootContextLoader.java:108)
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContextInternal(DefaultCacheAwareContextLoaderDelegate.java:225)
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContext(DefaultCacheAwareContextLoaderDelegate.java:152)
+	at org.springframework.test.context.support.DefaultTestContext.getApplicationContext(DefaultTestContext.java:130)
+	at org.springframework.test.context.web.ServletTestExecutionListener.setUpRequestContextIfNecessary(ServletTestExecutionListener.java:200)
+	at org.springframework.test.context.web.ServletTestExecutionListener.prepareTestInstance(ServletTestExecutionListener.java:139)
+	at org.springframework.test.context.TestContextManager.prepareTestInstance(TestContextManager.java:260)
+	at org.springframework.test.context.junit.jupiter.SpringExtension.postProcessTestInstance(SpringExtension.java:160)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeTestInstancePostProcessors$11(ClassBasedTestDescriptor.java:378)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.executeAndMaskThrowable(ClassBasedTestDescriptor.java:383)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeTestInstancePostProcessors$12(ClassBasedTestDescriptor.java:378)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.invokeTestInstancePostProcessors(ClassBasedTestDescriptor.java:377)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$instantiateAndPostProcessTestInstance$7(ClassBasedTestDescriptor.java:290)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.instantiateAndPostProcessTestInstance(ClassBasedTestDescriptor.java:289)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$testInstancesProvider$5(ClassBasedTestDescriptor.java:279)
+	at java.base/java.util.Optional.orElseGet(Optional.java:364)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$testInstancesProvider$6(ClassBasedTestDescriptor.java:278)
+	at org.junit.jupiter.engine.execution.TestInstancesProvider.getTestInstances(TestInstancesProvider.java:31)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$prepare$1(TestMethodTestDescriptor.java:105)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.prepare(TestMethodTestDescriptor.java:104)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.prepare(TestMethodTestDescriptor.java:68)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$prepare$2(NodeTestTask.java:128)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.prepare(NodeTestTask.java:128)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:160)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:160)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.h2.jdbc.JdbcSQLNonTransientException: Error General : "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2.mv.db [2.3.232/7]"
+General error: "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2.mv.db [2.3.232/7]" [50000-232]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:566)
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
+	... 144 more
+Caused by: org.h2.mvstore.MVStoreException: The file is locked: C:/Users/dario.diaz/Desktop/cursoMicroservicios/H2.mv.db [2.3.232/7]
+	at org.h2.mvstore.DataUtils.newMVStoreException(DataUtils.java:996)
+	at org.h2.mvstore.SingleFileStore.lockFileChannel(SingleFileStore.java:143)
+	at org.h2.mvstore.SingleFileStore.open(SingleFileStore.java:117)
+	at org.h2.mvstore.SingleFileStore.open(SingleFileStore.java:81)
+	at org.h2.mvstore.MVStore.<init>(MVStore.java:286)
+	... 138 more
