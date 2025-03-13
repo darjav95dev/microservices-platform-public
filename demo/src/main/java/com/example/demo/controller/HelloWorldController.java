@@ -21,6 +21,6 @@ public class HelloWorldController {
     @GetMapping("/helloWorld/{name}")
     @Operation(summary = " Hello World 2", description = "Hello World endpoint with a name parameter")
     public String helloWorld2(@PathVariable String name) {
-        return "Hello " + name + "!";
+        return "Hello " + name + " !";
     }
 }
