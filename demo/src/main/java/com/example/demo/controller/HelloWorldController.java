@@ -8,7 +8,7 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 @RestController
-@RequestMapping("/api/v1/hello")
+@RequestMapping("/api/v1") //recurso siempre en plural
 @Tag(name = "Demo Controller", description = "Endpoints for Demostration purposes")
 public class HelloWorldController {
 
