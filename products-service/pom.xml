@@ -1,0 +1,35 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+		 xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+		 xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+	<modelVersion>4.0.0</modelVersion>
+
+	<parent>
+		<groupId>formacion.alten.cursoMicroservicios</groupId>
+		<artifactId>cursoMicroservicios</artifactId>
+		<version>1.0.0</version>
+		<relativePath>../pom.xml</relativePath> <!-- Ajusta esta ruta según la estructura de tu proyecto -->
+	</parent>
+
+	<groupId>formacion.alten.cursoMicroservicios.demo.products</groupId>
+	<artifactId>products-service</artifactId>
+	<version>0.0.1-SNAPSHOT</version>
+	<name>products-service</name>
+	<description>products-service</description>
+
+	<build>
+		<plugins>
+			<plugin>
+				<groupId>org.springframework.boot</groupId>
+				<artifactId>spring-boot-maven-plugin</artifactId>
+				<executions>
+					<execution>
+						<goals>
+							<goal>repackage</goal>
+						</goals>
+					</execution>
+				</executions>
+			</plugin>
+		</plugins>
+	</build>
+
+</project>
