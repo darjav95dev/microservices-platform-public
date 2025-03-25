@@ -1,8 +1,11 @@
 spring:
   config:
     activate:
-      on-profile: docker
+      on-profile: local
 
 products:
   service:
     url: http://localhost:8081/api/v1/products
+orders:
+  service:
+    url: http://localhost:8082/api/v1/orders

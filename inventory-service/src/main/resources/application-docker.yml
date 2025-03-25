@@ -6,3 +6,6 @@ spring:
 products:
   service:
     url: http://products-service:8081/api/v1/products
+orders:
+  service:
+    url: http://orders-service:8082/api/v1/orders

@@ -10,8 +10,9 @@ import com.example.demo.orders.entities.OrderStatus;
 import com.example.demo.orders.exceptions.InvalidOrderException;
 import com.example.demo.orders.exceptions.OrderNotFoundException;
 import com.example.demo.orders.kafka.KafkaProducer;
-import com.example.demo.orders.kafka.adaptors.OrderEvent;
 import com.example.demo.orders.repository.OrderRepository;
+import com.example.demo.shared.OrderEvent;
+import com.example.demo.shared.OrderEventItem;
 import jakarta.transaction.Transactional;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
@@ -86,10 +87,16 @@ public class OrderServiceImpl implements OrderService {
         order.setItems(items);
         order = orderRepository.save(order);
 
+        // Crear la lista de OrderEventItem
+        List<OrderEventItem> itemsList = order.getItems().stream()
+                .map(item -> new OrderEventItem(item.getProductId(), item.getQuantity().intValue()))
+                .toList();
+
         // Publish Order Event to Kafka (Async)
         kafkaProducer.publishOrderEvent(new OrderEvent(
                 order.getId(),
-                order.getStatus().name()
+                order.getStatus().name(),
+                itemsList
         ));
 
         return new OrderResponse(

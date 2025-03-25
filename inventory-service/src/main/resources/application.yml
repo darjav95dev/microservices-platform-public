@@ -2,6 +2,8 @@ server:
   port: 8083
 
 spring:
+  main:
+    allow-bean-definition-overriding: true
   application:
     name: inventory-service
   datasource:
@@ -14,13 +16,12 @@ spring:
         ddl-auto: update
       database-platform: org.hibernate.dialect.H2Dialect
   kafka:
-    properties:
-      client.telemetry.enabled: false
+    bootstrap-servers: localhost:29092
     consumer:
-      bootstrap-servers: localhost:29092
       group-id: inventory-group
       key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
-      value-deserializer: org.springframework.kafka.support.serializer.JsonDeserializer
+      value-deserializer: org.springframework.kafka.support.serializer.ErrorHandlingDeserializer
       properties:
-        spring.json.value.default.type: com.example.OrderEvent
-        enable.idempotence: false
+        spring.deserializer.value.delegate.class: org.springframework.kafka.support.serializer.JsonDeserializer
+        spring.json.value.default.type: com.example.demo.shared.OrderEvent
+        spring.json.trusted.packages: "com.example.demo.*, java.util, java.lang"

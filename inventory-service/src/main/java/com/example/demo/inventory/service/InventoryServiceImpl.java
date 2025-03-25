@@ -2,6 +2,7 @@ package com.example.demo.inventory.service;
 
 import com.example.demo.inventory.adapters.InventoryRequest;
 import com.example.demo.inventory.adapters.InventoryResponse;
+import com.example.demo.inventory.client.OrderClient;
 import com.example.demo.inventory.entities.Inventory;
 import com.example.demo.inventory.repository.InventoryRepository;
 import org.springframework.stereotype.Service;
@@ -14,14 +15,16 @@ import java.util.stream.Collectors;
 public class InventoryServiceImpl implements InventoryService {
 
     private final InventoryRepository inventoryRepository;
-
-    public InventoryServiceImpl(InventoryRepository inventoryRepository) {
+    private final OrderClient orderClient;
+    public InventoryServiceImpl(InventoryRepository inventoryRepository,OrderClient orderClient) {
         this.inventoryRepository = inventoryRepository;
+        this.orderClient = orderClient;
     }
 
     @Override
     @Transactional
     public InventoryResponse updateStock(Long productId, int quantity) {
+
         Inventory inventory = inventoryRepository.findById(productId).orElseThrow(
                 () -> new IllegalArgumentException("Product not found")
         );

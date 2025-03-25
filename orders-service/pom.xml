@@ -15,6 +15,14 @@
 	<version>0.0.1-SNAPSHOT</version>
 	<name>orders-service</name>
 	<description>orders-service</description>
+	<dependencies>
+		<dependency>
+			<groupId>formacion.alten.cursoMicroservicios.demo.shared</groupId>
+			<artifactId>shared</artifactId>
+			<version>0.0.1-SNAPSHOT</version>
+			<classifier>original</classifier>
+		</dependency>
+	</dependencies>
 	<build>
 		<plugins>
 			<plugin>

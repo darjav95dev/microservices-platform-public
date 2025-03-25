@@ -1,10 +1,12 @@
 package com.example.demo.orders.kafka;
 
-import com.example.demo.orders.kafka.adaptors.OrderEvent;
+
+import com.example.demo.shared.OrderEvent;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.kafka.core.KafkaTemplate;
 import org.springframework.stereotype.Service;
+
 
 @Service
 public class KafkaProducer {

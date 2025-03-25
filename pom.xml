@@ -12,6 +12,7 @@
 		<module>products-service</module>
 		<module>orders-service</module>
 		<module>inventory-service</module>
+		<module>shared</module>
 	</modules>
 
 	<properties>
@@ -93,6 +94,14 @@
 		<dependency>
 			<groupId>org.springframework.cloud</groupId>
 			<artifactId>spring-cloud-starter-openfeign</artifactId>
+		</dependency>
+		<dependency>
+			<groupId>org.apache.kafka</groupId>
+			<artifactId>kafka-clients</artifactId>
+		</dependency>
+		<dependency>
+			<groupId>com.fasterxml.jackson.core</groupId>
+			<artifactId>jackson-databind</artifactId>
 		</dependency>
 	</dependencies>
 
