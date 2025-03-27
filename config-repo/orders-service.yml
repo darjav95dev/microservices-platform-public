@@ -1,0 +1,48 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: orders-service
+  datasource:
+    url: jdbc:h2:mem:testdb
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+    jpa:
+      hibernate:
+        ddl-auto: update
+      database-platform: org.hibernate.dialect.H2Dialect
+      h2:
+        console:
+          enabled: true
+          path: /h2-console
+  kafka:
+    properties:
+      client.telemetry.enabled: false
+    bootstrap-servers: localhost:29092
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.springframework.kafka.support.serializer.JsonSerializer
+      properties:
+        enable.idempotence: false
+
+logging:
+  level:
+    root: INFO
+    org.apache.kafka: DEBUG
+    org.springframework: INFO
+    org.hibernate.SQL: INFO
+
+resilience4j:
+  circuitbreaker:
+    instances:
+      products-service:
+        sliding-windows-size: 10
+        minimun-number-of-calls: 5
+        failure-rate-threshold: 50
+        wait-duration-in-open-state: 5s
+        # si en 10 llamadas el 50% fallan entonces abro el circuito durante 5s y a lo 5s vuelves
+        # a seguir el camino normal de ejecucion
+#    template:
+#      default-topic: orders-topic
