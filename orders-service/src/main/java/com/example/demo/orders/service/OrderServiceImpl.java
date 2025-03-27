@@ -13,9 +13,11 @@ import com.example.demo.orders.kafka.KafkaProducer;
 import com.example.demo.orders.repository.OrderRepository;
 import com.example.demo.shared.OrderEvent;
 import com.example.demo.shared.OrderEventItem;
+import io.github.resilience4j.retry.annotation.Retry;
 import jakarta.transaction.Transactional;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
+import io.github.resilience4j.circuitbreaker.annotation.CircuitBreaker;
 import org.springframework.stereotype.Service;
 
 import java.util.ArrayList;
@@ -25,6 +27,9 @@ import java.util.List;
 public class OrderServiceImpl implements OrderService {
 
     private static final String ORDER_NOT_FOUND = "Order not found";
+    private static final String PRODUCTS_SERVICE = "productsService";
+    private static final String PRODUCTS_SERVICE_RETRY = "productsServiceRetry";
+
 
     private final OrderRepository orderRepository;
     private final ProductClient productClient;
@@ -66,6 +71,8 @@ public class OrderServiceImpl implements OrderService {
 
     @Transactional
     @Override
+    @Retry(name = PRODUCTS_SERVICE_RETRY, fallbackMethod = "createOrderFallback")
+    @CircuitBreaker(name = PRODUCTS_SERVICE, fallbackMethod = "createOrderFallback")
     public OrderResponse createOrder(OrderRequest request) {
         // Validate all products exist (Synchronous call to `products-service`)
         request.items().forEach(item -> productClient.getProductById(item.productId()));
@@ -106,6 +113,10 @@ public class OrderServiceImpl implements OrderService {
                         .map(item -> new OrderResponse.OrderItemResponse(item.getId(), item.getProductId(), item.getQuantity()))
                         .toList()
         );
+    }
+
+    public OrderResponse createOrderFallback(OrderRequest request, Throwable ex){
+        return new OrderResponse(1L,"FAILED", null);
     }
 
     @Transactional
