@@ -17,13 +17,16 @@ public class ProductsMicroservice {
 	@Value("${server.port}")
 	private int serverPort;
 
+	@Value("${spring.security.oauth2.resourceserver.jwt.secret}")
+	String key;
+
 	public static void main(String[] args) {
 		SpringApplication.run(ProductsMicroservice.class, args);
 	}
 
 	@PostConstruct
 	public void init() {
-		System.out.println("Orders Service URL: " + serverPort);
+		System.out.println("Orders KEY: " + key + " " + serverPort);
 	}
 }
 

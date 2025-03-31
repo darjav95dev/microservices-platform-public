@@ -25,3 +25,8 @@ spring:
         spring.deserializer.value.delegate.class: org.springframework.kafka.support.serializer.JsonDeserializer
         spring.json.value.default.type: com.example.demo.shared.OrderEvent
         spring.json.trusted.packages: "com.example.demo.*, java.util, java.lang"
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          secret: MkcrjDT7lZuCDudubIJL21NDLOIXn/RnFAuD4JHet0i/Sx69C8pk6B65I33EGAqt

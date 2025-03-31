@@ -14,7 +14,8 @@
 		<module>inventory-service</module>
 		<module>shared</module>
         <module>config-server</module>
-    </modules>
+		<module>auth-service</module>
+	</modules>
 
 	<properties>
 		<java.version>21</java.version>
