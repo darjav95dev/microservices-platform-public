@@ -9,8 +9,6 @@ build:
   script:
     - export SPRING_PROFILES_ACTIVE=docker
     - mvn clean install -DskipTests
-  tags:
-    - dev
 
 #deploy:
 #  stage: deploy
