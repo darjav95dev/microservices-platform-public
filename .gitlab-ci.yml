@@ -2,13 +2,15 @@ image: openjdk:21-jdk-slim
 
 stages:
   - build
-#  - deploy
 
 build:
   stage: build
+  tags:
+    - build
   script:
     - export SPRING_PROFILES_ACTIVE=docker
     - mvn clean install -DskipTests
+
 
 #deploy:
 #  stage: deploy
