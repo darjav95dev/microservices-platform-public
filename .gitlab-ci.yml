@@ -1,23 +1,19 @@
-image: docker:latest
+image: maven:3.9.9-amazoncorretto-23-alpine
 
-services:
-  - docker:dind
-
-variables:
-  DOCKER_DRIVER: overlay2
-  DOCKER_TLS_CERTDIR: "/certs"
+stages:
+  - build
+#  - deploy
 
 build:
   stage: build
-  tags:
-    - dev
   script:
     - export SPRING_PROFILES_ACTIVE=docker
     - mvn clean install -DskipTests
-
-deploy:
-  stage: deploy
   tags:
     - dev
-  script:
-    - echo "Despliegue en proceso..."
+
+#deploy:
+#  stage: deploy
+#  script:
+#    - echo "Despliegue en proceso..."
+
