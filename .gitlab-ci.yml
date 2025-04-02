@@ -8,7 +8,6 @@ stages:
 build:
   stage: build
   script:
-    - export SPRING_PROFILES_ACTIVE=docker
     - echo "Building the project"
     - mvn clean install
 
