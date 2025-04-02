@@ -14,19 +14,19 @@ public class ProductsMicroservice {
 
 	private static final Logger logger = LoggerFactory.getLogger(ProductsMicroservice.class);
 
-	@Value("${server.port}")
-	private int serverPort;
-
-	@Value("${spring.security.oauth2.resourceserver.jwt.secret}")
-	String key;
+//	@Value("${server.port}")
+//	private int serverPort;
+//
+//	@Value("${spring.security.oauth2.resourceserver.jwt.secret}")
+//	String key;
 
 	public static void main(String[] args) {
 		SpringApplication.run(ProductsMicroservice.class, args);
 	}
 
-	@PostConstruct
-	public void init() {
-		System.out.println("Orders KEY: " + key + " " + serverPort);
-	}
+//	@PostConstruct
+//	public void init() {
+//		System.out.println("Orders KEY: " + key + " " + serverPort);
+//	}
 }
 

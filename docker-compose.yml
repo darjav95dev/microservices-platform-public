@@ -37,44 +37,76 @@ services:
       KAFKA_CLUSTERS_0_NAME: local
       KAFKA_CLUSTERS_0_BOOTSTRAPSERVERS: kafka:9092
       KAFKA_CLUSTERS_0_ZOOKEEPER: zookeeper:2181
-#  products-service:
-#    build:
-#      context: ./products-service
-#      dockerfile: Dockerfile
-#    ports:
-#      - "8081:8081"
-#    environment:
-#      SPRING_DATASOURCE_URL: jdbc:h2:mem:productsdb
-#      SPRING_PROFILES_ACTIVE: docker
-#      SPRING_KAFKA_BOOTSTRAP_SERVERS: kafka:9092
-#    depends_on:
-#      - kafka
-#
-#  orders-service:
-#    build:
-#      context: ./orders-service
-#      dockerfile: Dockerfile
-#    ports:
-#      - "8082:8082"
-#    environment:
-#      SPRING_DATASOURCE_URL: jdbc:h2:mem:ordersdb
-#      SPRING_PROFILES_ACTIVE: docker
-#      SPRING_KAFKA_BOOTSTRAP_SERVERS: kafka:9092
-#    depends_on:
-#      - products-service
-#      - kafka
-#  inventory-service:
-#    build:
-#      context: ./inventory-service
-#      dockerfile: Dockerfile
-#    container_name: inventory-service
-#    depends_on:
-#      - orders-service
-#      - kafka
-#    ports:
-#      - "8083:8083"
-#    environment:
-#      SPRING_PROFILES_ACTIVE: docker
-#      SPRING_DATASOURCE_URL: jdbc:h2:mem:inventorydb
-#      SPRING_KAFKA_BOOTSTRAP_SERVERS: kafka:9092
-
+  config-server:
+    build:
+      context: ./config-server
+      dockerfile: Dockerfile
+    ports:
+      - "8888:8888"
+    volumes:
+      - ./config-repo:/config-repo
+    environment:
+      SPRING_PROFILES_ACTIVE: native
+      SPRING_CLOUD_CONFIG_SERVER_NATIVE_SEARCH_LOCATIONS: file:/config-repo
+    depends_on:
+      - kafka
+  auth-service:
+    build:
+      context: ./auth-service
+      dockerfile: Dockerfile
+    ports:
+      - "8084:8084"
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:h2:mem:userdb
+      SPRING_PROFILES_ACTIVE: docker
+      SPRING_CLOUD_CONFIG_URI: http://config-server:8888
+    depends_on:
+      - config-server
+      - kafka
+  products-service:
+    build:
+      context: ./products-service
+      dockerfile: Dockerfile
+    ports:
+      - "8081:8081"
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:h2:mem:productsdb
+      SPRING_PROFILES_ACTIVE: docker
+      SPRING_KAFKA_BOOTSTRAP_SERVERS: kafka:9092
+      SPRING_CLOUD_CONFIG_URI: http://config-server:8888
+    depends_on:
+      - kafka
+      - config-server
+      - auth-service
+  orders-service:
+    build:
+      context: ./orders-service
+      dockerfile: Dockerfile
+    ports:
+      - "8082:8082"
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:h2:mem:ordersdb
+      SPRING_PROFILES_ACTIVE: docker
+      SPRING_KAFKA_BOOTSTRAP_SERVERS: localhost:9092
+      SPRING_CLOUD_CONFIG_URI: http://config-server:8888
+    depends_on:
+      - products-service
+      - kafka
+      - config-server
+      - auth-service
+  inventory-service:
+    build:
+      context: ./inventory-service
+      dockerfile: Dockerfile
+    container_name: inventory-service
+    depends_on:
+      - kafka
+      - config-server
+      - auth-service
+    ports:
+      - "8083:8083"
+    environment:
+      SPRING_PROFILES_ACTIVE: docker
+      SPRING_DATASOURCE_URL: jdbc:h2:mem:inventorydb
+      SPRING_KAFKA_BOOTSTRAP_SERVERS: localhost:9092
+      SPRING_CLOUD_CONFIG_URI: http://config-server:8888

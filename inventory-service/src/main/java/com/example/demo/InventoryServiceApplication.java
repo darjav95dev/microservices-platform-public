@@ -10,17 +10,17 @@ import org.springframework.cloud.openfeign.EnableFeignClients;
 @EnableFeignClients
 public class InventoryServiceApplication {
 
-	@Value("${orders.service.url}")
-	private String ordersServiceUrl;
+//	@Value("${orders.service.url}")
+//	private String ordersServiceUrl;
 
 	public static void main(String[] args) {
 		SpringApplication.run(InventoryServiceApplication.class, args);
 	}
 
-	@PostConstruct
-	public void init() {
-		System.out.println("Orders Service URL: " + ordersServiceUrl);
-	}
+//	@PostConstruct
+//	public void init() {
+//		System.out.println("Orders Service URL: " + ordersServiceUrl);
+//	}
 
 }
 

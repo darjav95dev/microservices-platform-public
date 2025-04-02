@@ -21,8 +21,11 @@ public class SecurityConfig {
                         .requestMatchers(
                                 "/swagger-ui/**",
                                 "/swagger-ui.html",
-                                "/v3/api-docs/**"
+                                "/v3/api-docs/**",
+                                "/internal/**" // Permitir acceso a rutas internas
                         ).permitAll()
+                        .requestMatchers(request -> "inventory-service".equals(request.getHeader("X-Service-Name")))
+                        .permitAll() // Permitir acceso a solicitudes inventory-service
                         .anyRequest().authenticated() // Requiere autenticación para cualquier otra solicitud
                 )
                 .oauth2ResourceServer(oauth2 -> oauth2

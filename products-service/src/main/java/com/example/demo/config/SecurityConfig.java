@@ -21,7 +21,8 @@ public class SecurityConfig {
                         .requestMatchers(
                                 "/swagger-ui/**",
                                 "/swagger-ui.html",
-                                "/v3/api-docs/**"
+                                "/v3/api-docs/**",
+                                "/internal/**" // Permitir acceso a rutas internas
                         ).permitAll()
                         .requestMatchers(HttpMethod.GET, "/api/v1/products/**" ).permitAll() // Permitir acceso a GET /api/v1/products/**
                         .anyRequest().authenticated() // Requiere autenticación para cualquier otra solicitud

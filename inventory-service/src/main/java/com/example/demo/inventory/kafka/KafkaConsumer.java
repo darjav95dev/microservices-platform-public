@@ -28,7 +28,7 @@ public class KafkaConsumer {
     @KafkaListener(topics = "orders-topic", groupId = "inventory-group")
     public void consumeOrderEvent(OrderEvent orderEvent) {
         logger.info("📥 Received order event: {}", orderEvent);
-        OrderResponse orderResponse = orderClient.getOrderById(orderEvent.id());
+        OrderResponse orderResponse = orderClient.getOrderById(orderEvent.id(),"inventory-service");
         if (orderResponse != null) {
             orderResponse.items().forEach(item -> {
                 InventoryResponse inventoryFinal = inventoryService.updateStock(item.productId(),item.quantity().intValue());
