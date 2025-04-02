@@ -10,12 +10,11 @@ build:
   script:
     - export SPRING_PROFILES_ACTIVE=docker
     - echo "Building the project"
-    - mvn clean install -DskipTests
+    - mvn clean install
 
 test:
   stage: test
   script:
-    - export SPRING_PROFILES_ACTIVE=docker
     - echo "Test the project"
     - mvn test
 
