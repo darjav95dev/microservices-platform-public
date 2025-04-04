@@ -1,0 +1,29 @@
+server:
+  port: 8761
+
+spring:
+  application:
+    name: eureka-server
+#  security:
+#    oauth2:
+#      resourceserver:
+#        jwt:
+#          secret: Nv0yhO8Ig4fnvczxMKTDtjenwHkGZmBLbtgOsUrIzF/u5Z66u8cPSURp1IOE7wfB
+
+eureka:
+  instance:
+#    prefer-ip-address: true
+  client:
+    register-with-eureka: false
+    fetch-registry: false
+  server:
+    enable-self-preservation: false
+
+logging:
+  level:
+    root: INFO
+    com.netflix.eureka: DEBUG
+    com.netflix.discovery: DEBUG
+  file:
+    name: eureka.log
+

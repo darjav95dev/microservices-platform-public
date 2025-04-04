@@ -10,6 +10,10 @@
 		<relativePath>../pom.xml</relativePath> <!-- Ajusta esta ruta según la estructura de tu proyecto -->
 	</parent>
 
+	<properties>
+		<spring-cloud.version>2024.0.0</spring-cloud.version>
+	</properties>
+
 	<groupId>formacion.alten.cursoMicroservicios.demo.products</groupId>
 	<artifactId>products-service</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
@@ -18,15 +22,23 @@
 
 	<dependencies>
 		<dependency>
+			<groupId>formacion.alten.cursoMicroservicios.demo.shared</groupId>
+			<artifactId>shared</artifactId>
+			<version>0.0.1-SNAPSHOT</version>
+			<classifier>original</classifier>
+		</dependency>
+		<dependency>
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-security</artifactId>
 		</dependency>
-
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-oauth2-resource-server</artifactId>
 		</dependency>
-
+		<dependency>
+			<groupId>org.springframework.cloud</groupId>
+			<artifactId>spring-cloud-starter-netflix-eureka-client</artifactId>
+		</dependency>
 	</dependencies>
 
 	<build>

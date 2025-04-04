@@ -1,42 +1,155 @@
+#services:
+#  zookeeper:
+#    image: confluentinc/cp-zookeeper:7.3.0
+#    container_name: zookeeper
+#    restart: always
+#    environment:
+#      ZOOKEEPER_CLIENT_PORT: 2181
+#      ZOOKEEPER_TICK_TIME: 2000
+#
+#  kafka:
+#    image: confluentinc/cp-kafka:7.3.0
+#    container_name: kafka
+#    restart: always
+#    depends_on:
+#      - zookeeper
+#    ports:
+#      - "9092:9092"      # Para conexiones internas (puerto original, si lo deseas)
+#      - "29092:29092"    # Nuevo puerto para conexiones desde localhost
+#    environment:
+#      KAFKA_BROKER_ID: 1
+#      KAFKA_ZOOKEEPER_CONNECT: zookeeper:2181
+#      # Definir dos listeners: uno interno y otro externo
+#      KAFKA_LISTENERS: PLAINTEXT://0.0.0.0:9092,PLAINTEXT_HOST://0.0.0.0:29092
+#      # Anunciar listeners de acuerdo al entorno: para contenedores se usará 'kafka', para host 'localhost'
+#      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092,PLAINTEXT_HOST://localhost:29092
+#      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: PLAINTEXT:PLAINTEXT,PLAINTEXT_HOST:PLAINTEXT
+#      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+#      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "true"
+#      KAFKA_CREATE_TOPICS: "orders-topic:1:1"
+#  kafka-ui:
+#    image: provectuslabs/kafka-ui:latest
+#    container_name: kafka-ui
+#    restart: always
+#    ports:
+#      - "8080:8080"
+#    environment:
+#      KAFKA_CLUSTERS_0_NAME: local
+#      KAFKA_CLUSTERS_0_BOOTSTRAPSERVERS: kafka:9092
+#      KAFKA_CLUSTERS_0_ZOOKEEPER: zookeeper:2181
+#  config-server:
+#    build:
+#      context: ./config-server
+#      dockerfile: Dockerfile
+#    ports:
+#      - "8888:8888"
+#    volumes:
+#      - ./config-repo:/config-repo
+#    environment:
+#      SPRING_PROFILES_ACTIVE: native
+#      SPRING_CLOUD_CONFIG_SERVER_NATIVE_SEARCH_LOCATIONS: file:/config-repo
+#    depends_on:
+#      - kafka
+#  auth-service:
+#    build:
+#      context: ./auth-service
+#      dockerfile: Dockerfile
+#    ports:
+#      - "8084:8084"
+#    environment:
+#      SPRING_DATASOURCE_URL: jdbc:h2:mem:userdb
+#      SPRING_PROFILES_ACTIVE: docker
+#      SPRING_CLOUD_CONFIG_URI: http://config-server:8888
+#    depends_on:
+#      - config-server
+#      - kafka
+#  products-service:
+#    build:
+#      context: ./products-service
+#      dockerfile: Dockerfile
+#    ports:
+#      - "8081:8081"
+#    environment:
+#      SPRING_DATASOURCE_URL: jdbc:h2:mem:productsdb
+#      SPRING_PROFILES_ACTIVE: docker
+#      SPRING_KAFKA_BOOTSTRAP_SERVERS: kafka:9092
+#      SPRING_CLOUD_CONFIG_URI: http://config-server:8888
+#    depends_on:
+#      - kafka
+#      - config-server
+#      - auth-service
+#  orders-service:
+#    build:
+#      context: ./orders-service
+#      dockerfile: Dockerfile
+#    ports:
+#      - "8082:8082"
+#    environment:
+#      SPRING_DATASOURCE_URL: jdbc:h2:mem:ordersdb
+#      SPRING_PROFILES_ACTIVE: docker
+#      SPRING_KAFKA_BOOTSTRAP_SERVERS: localhost:9092
+#      SPRING_CLOUD_CONFIG_URI: http://config-server:8888
+#    depends_on:
+#      - products-service
+#      - kafka
+#      - config-server
+#      - auth-service
+#  inventory-service:
+#    build:
+#      context: ./inventory-service
+#      dockerfile: Dockerfile
+#    container_name: inventory-service
+#    depends_on:
+#      - kafka
+#      - config-server
+#      - auth-service
+#    ports:
+#      - "8083:8083"
+#    environment:
+#      SPRING_PROFILES_ACTIVE: docker
+#      SPRING_DATASOURCE_URL: jdbc:h2:mem:inventorydb
+#      SPRING_KAFKA_BOOTSTRAP_SERVERS: localhost:9092
+#      SPRING_CLOUD_CONFIG_URI: http://config-server:8888
 services:
-  zookeeper:
-    image: confluentinc/cp-zookeeper:7.3.0
-    container_name: zookeeper
-    restart: always
-    environment:
-      ZOOKEEPER_CLIENT_PORT: 2181
-      ZOOKEEPER_TICK_TIME: 2000
-
-  kafka:
-    image: confluentinc/cp-kafka:7.3.0
-    container_name: kafka
-    restart: always
-    depends_on:
-      - zookeeper
+  eureka-server:
+    build: ./eureka-server
+    image: eureka-server
+    container_name: eureka-server
     ports:
-      - "9092:9092"      # Para conexiones internas (puerto original, si lo deseas)
-      - "29092:29092"    # Nuevo puerto para conexiones desde localhost
-    environment:
-      KAFKA_BROKER_ID: 1
-      KAFKA_ZOOKEEPER_CONNECT: zookeeper:2181
-      # Definir dos listeners: uno interno y otro externo
-      KAFKA_LISTENERS: PLAINTEXT://0.0.0.0:9092,PLAINTEXT_HOST://0.0.0.0:29092
-      # Anunciar listeners de acuerdo al entorno: para contenedores se usará 'kafka', para host 'localhost'
-      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092,PLAINTEXT_HOST://localhost:29092
-      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: PLAINTEXT:PLAINTEXT,PLAINTEXT_HOST:PLAINTEXT
-      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
-      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "true"
-      KAFKA_CREATE_TOPICS: "orders-topic:1:1"
-  kafka-ui:
-    image: provectuslabs/kafka-ui:latest
-    container_name: kafka-ui
-    restart: always
+      - "8761:8761"
+    depends_on:
+      - config-server
+  gateway-service:
+    build: ./gateway-service
+    container_name: gateway-service
     ports:
       - "8080:8080"
     environment:
-      KAFKA_CLUSTERS_0_NAME: local
-      KAFKA_CLUSTERS_0_BOOTSTRAPSERVERS: kafka:9092
-      KAFKA_CLUSTERS_0_ZOOKEEPER: zookeeper:2181
+      - EUREKA_DEFAULT_ZONE=http://eureka-server:8761/eureka
+      - EUREKA_INSTANCE_HOSTNAME=gateway-service
+      - EUREKA_INSTANCE_ID=gateway-service:$${server.port}
+    depends_on:
+      - eureka-server
+      - config-server
+      - products-service
+
+  products-service:
+    build: ./products-service
+    container_name: products-service
+    ports:
+      - "8081:8081"
+    environment:
+      - SERVER_PORT=8081
+      - SPRING_APPLICATION_NAME=products-service
+      - SPRING_DATASOURCE_URL=jdbc:h2:mem:productsdb
+      - SPRING_CLOUD_CONFIG_URI=http://config-server:8888
+      - EUREKA_DEFAULT_ZONE=http://eureka-server:8761/eureka
+      - EUREKA_INSTANCE_HOSTNAME=products-service
+      - EUREKA_INSTANCE_ID=products-service:$${server.port}
+    depends_on:
+      - eureka-server
+      - config-server
+
   config-server:
     build:
       context: ./config-server
@@ -48,65 +161,3 @@ services:
     environment:
       SPRING_PROFILES_ACTIVE: native
       SPRING_CLOUD_CONFIG_SERVER_NATIVE_SEARCH_LOCATIONS: file:/config-repo
-    depends_on:
-      - kafka
-  auth-service:
-    build:
-      context: ./auth-service
-      dockerfile: Dockerfile
-    ports:
-      - "8084:8084"
-    environment:
-      SPRING_DATASOURCE_URL: jdbc:h2:mem:userdb
-      SPRING_PROFILES_ACTIVE: docker
-      SPRING_CLOUD_CONFIG_URI: http://config-server:8888
-    depends_on:
-      - config-server
-      - kafka
-  products-service:
-    build:
-      context: ./products-service
-      dockerfile: Dockerfile
-    ports:
-      - "8081:8081"
-    environment:
-      SPRING_DATASOURCE_URL: jdbc:h2:mem:productsdb
-      SPRING_PROFILES_ACTIVE: docker
-      SPRING_KAFKA_BOOTSTRAP_SERVERS: kafka:9092
-      SPRING_CLOUD_CONFIG_URI: http://config-server:8888
-    depends_on:
-      - kafka
-      - config-server
-      - auth-service
-  orders-service:
-    build:
-      context: ./orders-service
-      dockerfile: Dockerfile
-    ports:
-      - "8082:8082"
-    environment:
-      SPRING_DATASOURCE_URL: jdbc:h2:mem:ordersdb
-      SPRING_PROFILES_ACTIVE: docker
-      SPRING_KAFKA_BOOTSTRAP_SERVERS: localhost:9092
-      SPRING_CLOUD_CONFIG_URI: http://config-server:8888
-    depends_on:
-      - products-service
-      - kafka
-      - config-server
-      - auth-service
-  inventory-service:
-    build:
-      context: ./inventory-service
-      dockerfile: Dockerfile
-    container_name: inventory-service
-    depends_on:
-      - kafka
-      - config-server
-      - auth-service
-    ports:
-      - "8083:8083"
-    environment:
-      SPRING_PROFILES_ACTIVE: docker
-      SPRING_DATASOURCE_URL: jdbc:h2:mem:inventorydb
-      SPRING_KAFKA_BOOTSTRAP_SERVERS: localhost:9092
-      SPRING_CLOUD_CONFIG_URI: http://config-server:8888

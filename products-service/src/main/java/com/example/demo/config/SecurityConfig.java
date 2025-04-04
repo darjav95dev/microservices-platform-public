@@ -25,7 +25,8 @@ public class SecurityConfig {
                                 "/internal/**" // Permitir acceso a rutas internas
                         ).permitAll()
                         .requestMatchers(HttpMethod.GET, "/api/v1/products/**" ).permitAll() // Permitir acceso a GET /api/v1/products/**
-                        .anyRequest().authenticated() // Requiere autenticación para cualquier otra solicitud
+//                        .anyRequest().authenticated() // Requiere autenticación para cualquier otra solicitud
+                                .anyRequest().permitAll()
                 )
                 .oauth2ResourceServer(oauth2 -> oauth2
                         .jwt(Customizer.withDefaults())); //Configura el servidor de recursos OAuth2 para usar JWT (JSON Web Tokens)
