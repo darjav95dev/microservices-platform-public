@@ -30,3 +30,23 @@ spring:
       resourceserver:
         jwt:
           secret: MkcrjDT7lZuCDudubIJL21NDLOIXn/RnFAuD4JHet0i/Sx69C8pk6B65I33EGAqt
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,httptrace,loggers,prometheus
+  endpoint:
+    health:
+      show-details: always
+  info:
+    app:
+      name: inventory-service
+      description: Servicio de inventario
+      version: 1.0.0
+  metrics:
+    export:
+      prometheus:
+        enabled: true
+    endpoint:
+      prometheus:
+        enabled: true

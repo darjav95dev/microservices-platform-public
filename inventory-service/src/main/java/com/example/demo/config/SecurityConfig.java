@@ -24,7 +24,8 @@ public class SecurityConfig {
                                 "/v3/api-docs/**",
                                 "/internal/**" // Permitir acceso a rutas internas
                         ).permitAll()
-                        .anyRequest().authenticated() // Requiere autenticación para cualquier otra solicitud
+                                .anyRequest().permitAll()
+//                        .anyRequest().authenticated() // Requiere autenticación para cualquier otra solicitud
                 )
                 .oauth2ResourceServer(oauth2 -> oauth2
                         .jwt(Customizer.withDefaults())); //Configura el servidor de recursos OAuth2 para usar JWT (JSON Web Tokens)

@@ -190,11 +190,37 @@ services:
       - SPRING_CLOUD_CONFIG_URI=http://config-server:8888
     depends_on:
       - config-server
+  orders-service:
+    build:
+      context: ./orders-service
+      dockerfile: Dockerfile
+    ports:
+      - "8082:8082"
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:h2:mem:ordersdb
+      SPRING_PROFILES_ACTIVE: docker
+      SPRING_CLOUD_CONFIG_URI: http://config-server:8888
+    depends_on:
+      - products-service
+      - config-server
+  inventory-service:
+    build:
+      context: ./inventory-service
+      dockerfile: Dockerfile
+    container_name: inventory-service
+    depends_on:
+      - config-server
+    ports:
+      - "8083:8083"
+    environment:
+      SPRING_PROFILES_ACTIVE: docker
+      SPRING_DATASOURCE_URL: jdbc:h2:mem:inventorydb
+      SPRING_CLOUD_CONFIG_URI: http://config-server:8888
   prometheus:
     image: prom/prometheus
     container_name: prometheus
     volumes:
-      - ./products-service/docker/prometheus.yml:/etc/prometheus/prometheus.yml
+      - ./prometheus/prometheus.yml:/etc/prometheus/prometheus.yml
     ports:
       - "9091:9090"
 

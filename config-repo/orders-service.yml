@@ -51,3 +51,23 @@ resilience4j:
         # a seguir el camino normal de ejecucion
 #    template:
 #      default-topic: orders-topic
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,httptrace,loggers,prometheus
+  endpoint:
+    health:
+      show-details: always
+  info:
+    app:
+      name: orders-service
+      description: Servicio de ordenes
+      version: 1.0.0
+  metrics:
+    export:
+      prometheus:
+        enabled: true
+    endpoint:
+      prometheus:
+        enabled: true

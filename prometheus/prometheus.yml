@@ -1,0 +1,19 @@
+global:
+  scrape_interval: 5s
+
+scrape_configs:
+  - job_name: 'products-service'
+    static_configs:
+      - targets: ['products-service:8081']
+    metrics_path: /actuator/prometheus
+  - job_name: 'orders-service'
+    static_configs:
+      - targets: ['orders-service:8082']
+    metrics_path: /actuator/prometheus
+  - job_name: 'inventory-service'
+    static_configs:
+      - targets: ['inventory-service:8083']
+    metrics_path: /actuator/prometheus
+# para ejecutar en local - targets: ['192.168.0.100:8081']
+# en el localhost:8081/actuator/prometheus ahi se guardaran las metricas
+# grafana se encarga de realizar graficas sobre esto
