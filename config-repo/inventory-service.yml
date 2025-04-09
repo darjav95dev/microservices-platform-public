@@ -50,3 +50,16 @@ management:
     endpoint:
       prometheus:
         enabled: true
+
+eureka:
+  client:
+    service-url:
+      defaultZone: ${EUREKA_DEFAULT_ZONE:http://localhost:8761/eureka}
+  instance:
+    hostname: ${EUREKA_INSTANCE_HOSTNAME:localhost}
+    prefer-ip-address: true
+    instance-id: ${EUREKA_INSTANCE_ID:localhost:${spring.application.name}:${server.port}}
+
+logging:
+  level:
+    org.springframework.cloud.gateway: TRACE

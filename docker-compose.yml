@@ -167,6 +167,27 @@
 
 
 services:
+  eureka-server:
+    build: ./eureka-server
+    image: eureka-server
+    container_name: eureka-server
+    ports:
+      - "8761:8761"
+    depends_on:
+      - config-server
+  gateway-service:
+    build: ./gateway-service
+    container_name: gateway-service
+    ports:
+      - "8080:8080"
+    environment:
+      - EUREKA_DEFAULT_ZONE=http://eureka-server:8761/eureka
+      - EUREKA_INSTANCE_HOSTNAME=gateway-service
+      - EUREKA_INSTANCE_ID=gateway-service:$${server.port}
+    depends_on:
+      - eureka-server
+      - config-server
+      - products-service
   config-server:
     build:
       context: ./config-server
@@ -188,7 +209,11 @@ services:
       - SERVER_PORT=8081
       - SPRING_DATASOURCE_URL=jdbc:h2:mem:productsdb
       - SPRING_CLOUD_CONFIG_URI=http://config-server:8888
+      - EUREKA_DEFAULT_ZONE=http://eureka-server:8761/eureka
+      - EUREKA_INSTANCE_HOSTNAME=products-service
+      - EUREKA_INSTANCE_ID=products-service:$${server.port}
     depends_on:
+      - eureka-server
       - config-server
   orders-service:
     build:
@@ -200,6 +225,9 @@ services:
       SPRING_DATASOURCE_URL: jdbc:h2:mem:ordersdb
       SPRING_PROFILES_ACTIVE: docker
       SPRING_CLOUD_CONFIG_URI: http://config-server:8888
+      EUREKA_DEFAULT_ZONE: http://eureka-server:8761/eureka
+      EUREKA_INSTANCE_HOSTNAME: orders-service
+      EUREKA_INSTANCE_ID: orders-service:$${server.port}
     depends_on:
       - products-service
       - config-server
@@ -216,6 +244,9 @@ services:
       SPRING_PROFILES_ACTIVE: docker
       SPRING_DATASOURCE_URL: jdbc:h2:mem:inventorydb
       SPRING_CLOUD_CONFIG_URI: http://config-server:8888
+      EUREKA_DEFAULT_ZONE: http://eureka-server:8761/eureka
+      EUREKA_INSTANCE_HOSTNAME: inventory-service
+      EUREKA_INSTANCE_ID: inventory-service:$${server.port}
   prometheus:
     image: prom/prometheus
     container_name: prometheus
