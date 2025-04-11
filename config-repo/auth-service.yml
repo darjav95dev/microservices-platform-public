@@ -21,3 +21,8 @@ spring:
       console:
         enabled: true
         path: /h2-console
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          secret-key: MkcrjDT7lZuCDudubIJL21NDLOIXn/RnFAuD4JHet0i/Sx69C8pk6B65I33EGAqt

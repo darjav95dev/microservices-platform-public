@@ -10,6 +10,9 @@ import javax.crypto.spec.SecretKeySpec;
 @Configuration
 public class JwtDecoderConfig {
 
+    // Todo lo que esta en el shared relacionado con Autentificacion seria para ponerlo en los microservicios
+    //  Ahora activa autentificacion por gateway
+
     @Value("${spring.security.oauth2.resourceserver.jwt.secret}")
     String key;
     @Bean

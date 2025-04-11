@@ -17,6 +17,15 @@ public class InventoryServiceApplication {
 		SpringApplication.run(InventoryServiceApplication.class, args);
 	}
 
+
+	@Value("${spring.kafka.bootstrap-servers}")
+	private String bootstrapServers;
+
+	@PostConstruct
+	public void logBootstrapServers() {
+		System.out.println("SPRING_KAFKA_BOOTSTRAP_SERVERS: " + bootstrapServers);
+	}
+
 //	@PostConstruct
 //	public void init() {
 //		System.out.println("Orders Service URL: " + ordersServiceUrl);
