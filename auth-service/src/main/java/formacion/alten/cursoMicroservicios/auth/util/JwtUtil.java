@@ -49,9 +49,9 @@ public class JwtUtil {
                 .compact();
     }
 
-    public String generateTokenMicroservice (String username, String roles) {
+    //Autenticacion en Microservicio
 
-        //Autenticacion en Microservicio
+    public String generateTokenMicroservice (String username, String roles) {
 
         return Jwts.builder()
                 .setSubject(username)
