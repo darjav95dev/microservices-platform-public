@@ -34,7 +34,7 @@ public class UserServiceImpl implements UserService {
             User user = User.builder()
                     .username(userRequest.userName())
                     .password(passwordEncoder.encode((userRequest.password())))
-                    .roles("Roles User")
+                    .roles(userRequest.roles())
                     .build();
             User savedUser = userRepository.save(user);
             return new UserResponse(savedUser.getUsername(), savedUser.getRoles());
