@@ -57,7 +57,7 @@ public class UserServiceImpl implements UserService {
     }
 
     @Override
-    public Optional<String> authenticateUser(UserRequest userRequest) {
+    public Optional<String> authenticateUser(UserRequest userRequest) throws Exception {
         Optional<UserResponse> userResponse = Optional.empty();
         Optional<User> user = userRepository.findByUsername(userRequest.userName());
         if(user.isPresent() && passwordEncoder.matches(userRequest.password(), user.get().getPassword())){

@@ -14,7 +14,7 @@ public interface UserService {
 
     Optional<UserResponse> getUserByUserName(String username);
 
-    Optional<String> authenticateUser(UserRequest userRequest);
+    Optional<String> authenticateUser(UserRequest userRequest) throws Exception;
 
     void deleteUser(Long id);
 

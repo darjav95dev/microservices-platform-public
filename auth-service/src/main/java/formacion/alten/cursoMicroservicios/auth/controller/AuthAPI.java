@@ -19,7 +19,7 @@ public interface AuthAPI {
     @Operation(summary = "User login", description = "Authenticates a user with username and password.")
     @ApiResponse(responseCode = "200", description = "Login successful", content = @Content(mediaType = "application/json", schema = @Schema(implementation = UserResponse.class)))
     @ApiResponse(responseCode = "401", description = "Unauthorized", content = @Content)
-    ResponseEntity<String> login(@RequestBody UserRequest user);
+    ResponseEntity<String> login(@RequestBody UserRequest user) throws Exception;
 
     @PostMapping("/register")
     @Operation(summary = "User registration", description = "Registers a new user with username, password, and email.")

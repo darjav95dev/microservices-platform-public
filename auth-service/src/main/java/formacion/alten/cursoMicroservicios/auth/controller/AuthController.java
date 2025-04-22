@@ -25,7 +25,7 @@ public class AuthController implements AuthAPI{
     }
 
     @Override
-    public ResponseEntity<String> login(UserRequest user) {
+    public ResponseEntity<String> login(UserRequest user) throws Exception {
         String token = userService.authenticateUser(user).
                 orElseThrow(() -> new RuntimeException("Invalid credentials"));
     return ResponseEntity.ok(token);
