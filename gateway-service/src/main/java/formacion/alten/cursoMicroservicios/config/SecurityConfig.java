@@ -15,6 +15,11 @@ import org.springframework.security.oauth2.server.resource.authentication.JwtAut
 import org.springframework.security.oauth2.server.resource.authentication.JwtGrantedAuthoritiesConverter;
 import org.springframework.security.web.server.SecurityWebFilterChain;
 import reactor.core.publisher.Mono;
+
+import java.net.URI;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.nio.file.Paths;
 import java.security.KeyFactory;
 import java.security.interfaces.RSAPublicKey;
 import java.security.spec.X509EncodedKeySpec;
@@ -29,8 +34,22 @@ public class SecurityConfig {
     @Bean
     public ReactiveJwtDecoder jwtDecoder() throws Exception {
 
+
+        // Leer el contenido del archivo PEM
+         Path path = Paths.get(new URI(secretKey));
+         String publicKeyPEM = Files.readString(path);
+
+        System.out.println("publicKeyPEM " + publicKeyPEM);
+
+        // Eliminar las etiquetas de inicio y fin de firma
+         publicKeyPEM = publicKeyPEM.replace("-----BEGIN PUBLIC KEY-----", "")
+         .replace("-----END PUBLIC KEY-----", "")
+         .replaceAll("\\s", ""); // Eliminar espacios en blanco
+
+        System.out.println("publicKeyPEMFINAL " + publicKeyPEM);
+
         // Decodificar la clave pública desde base64
-        byte[] decodedKey = Base64.getDecoder().decode(secretKey);
+        byte[] decodedKey = Base64.getDecoder().decode(publicKeyPEM);
 
         // Crear el objeto RSAPublicKey
         X509EncodedKeySpec keySpec = new X509EncodedKeySpec(decodedKey);
