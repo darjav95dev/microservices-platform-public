@@ -1,0 +1,249 @@
+services:
+  # Este archivo es una configuración de Docker Compose para una arquitectura de microservicios.
+
+  eureka-server:
+    # Servicio del servidor Eureka para el registro y descubrimiento de servicios.
+    build: ./eureka-server
+    volumes:
+      # Monta el script wait-for-it.sh para esperar a que otros servicios estén disponibles.
+      - ./wait-for-it.sh:/wait-for-it.sh
+    image: eureka-server
+    container_name: eureka-server
+    ports:
+      # Expone el puerto 8761 para el servidor Eureka.
+      - "8761:8761"
+    environment:
+      # Configura la URI del servidor de configuración.
+      - SPRING_CLOUD_CONFIG_URI=http://config-server:8888
+    depends_on:
+      # Depende del servidor de configuración.
+      - config-server
+    entrypoint:
+      # Espera a que el servidor de configuración esté disponible antes de iniciar.
+      ["./wait-for-it.sh", "config-server:8888", "--", "java", "-jar", "app.jar"]
+
+  gateway-service:
+    # Servicio de puerta de enlace para enrutar solicitudes a otros microservicios.
+    build: ./gateway-service
+    volumes:
+      - ./wait-for-it.sh:/wait-for-it.sh
+    container_name: gateway-service
+    ports:
+      # Expone el puerto 8080 para la puerta de enlace.
+      - "8080:8080"
+    environment:
+      # Configura Eureka y el servidor de configuración.
+      EUREKA_DEFAULT_ZONE: http://eureka-server:8761/eureka
+      EUREKA_INSTANCE_HOSTNAME: gateway-service
+      EUREKA_INSTANCE_ID: gateway-service:$${server.port}
+      SPRING_CLOUD_CONFIG_URI: http://config-server:8888
+    depends_on:
+      # Depende de Eureka, el servidor de configuración y el servicio de productos.
+      - eureka-server
+      - config-server
+      - products-service
+    entrypoint:
+      # Espera a que los servicios dependientes estén disponibles antes de iniciar.
+      ["./wait-for-it.sh", "eureka-server:8761", "--", "./wait-for-it.sh", "config-server:8888", "--", "./wait-for-it.sh", "products-service:8081", "--", "java", "-jar", "app.jar"]
+
+  zookeeper:
+    # Servicio de Zookeeper para coordinar Kafka.
+    image: confluentinc/cp-zookeeper:7.3.0
+    container_name: zookeeper
+    restart: always
+    environment:
+      # Configuración básica de Zookeeper.
+      ZOOKEEPER_CLIENT_PORT: 2181
+      ZOOKEEPER_TICK_TIME: 2000
+
+  kafka:
+    # Servicio de Kafka para mensajería entre microservicios.
+    image: confluentinc/cp-kafka:7.3.0
+    container_name: kafka
+    volumes:
+      - ./wait-for-it.sh:/wait-for-it.sh
+    restart: always
+    depends_on:
+      # Depende de Zookeeper.
+      - zookeeper
+    ports:
+      # Expone los puertos para Kafka.
+      - "9092:9092"
+      - "29092:29092"
+    environment:
+      # Configuración de Kafka, incluyendo listeners y tópicos.
+      KAFKA_BROKER_ID: 1
+      KAFKA_ZOOKEEPER_CONNECT: zookeeper:2181
+      KAFKA_LISTENERS: PLAINTEXT://0.0.0.0:9092,PLAINTEXT_HOST://0.0.0.0:29092
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092,PLAINTEXT_HOST://localhost:29092
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: PLAINTEXT:PLAINTEXT,PLAINTEXT_HOST:PLAINTEXT
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "true"
+      KAFKA_CREATE_TOPICS: "orders-topic:1:1"
+
+  kafka-ui:
+    # Interfaz gráfica para gestionar Kafka.
+    image: provectuslabs/kafka-ui:latest
+    container_name: kafka-ui
+    restart: always
+    ports:
+      # Expone el puerto 8087 para la interfaz de Kafka.
+      - "8087:8087"
+    environment:
+      # Configuración de conexión a Kafka y Zookeeper.
+      KAFKA_CLUSTERS_0_NAME: local
+      KAFKA_CLUSTERS_0_BOOTSTRAPSERVERS: kafka:9092
+      KAFKA_CLUSTERS_0_ZOOKEEPER: zookeeper:2181
+      SERVER_PORT: 8087
+
+  config-server:
+    # Servidor de configuración para centralizar configuraciones de los microservicios.
+    build:
+      context: ./config-server
+      dockerfile: Dockerfile
+    ports:
+      # Expone el puerto 8888 para el servidor de configuración.
+      - "8888:8888"
+    volumes:
+      # Monta el repositorio de configuraciones.
+      - ./config-repo:/config-repo
+    environment:
+      # Configura el perfil activo y la ubicación de las configuraciones.
+      SPRING_PROFILES_ACTIVE: native
+      SPRING_CLOUD_CONFIG_SERVER_NATIVE_SEARCH_LOCATIONS: file:/config-repo
+
+  products-service:
+    # Servicio de productos.
+    build: ./products-service
+    volumes:
+      - ./wait-for-it.sh:/wait-for-it.sh
+      - ./data:/data
+    container_name: products-service
+    ports:
+      # Expone el puerto 8081 para el servicio de productos.
+      - "8081:8081"
+    environment:
+      # Configuración del servicio, incluyendo Eureka, Kafka y el servidor de configuración.
+      - SERVER_PORT=8081
+      - SPRING_CLOUD_CONFIG_URI=http://config-server:8888
+      - EUREKA_DEFAULT_ZONE=http://eureka-server:8761/eureka
+      - EUREKA_INSTANCE_HOSTNAME=products-service
+      - EUREKA_INSTANCE_ID=products-service:$${server.port}
+      - SPRING_KAFKA_BOOTSTRAP_SERVERS= kafka:9092
+    depends_on:
+      # Depende de Eureka y el servidor de configuración.
+      - eureka-server
+      - config-server
+    entrypoint:
+      # Espera a que los servicios dependientes estén disponibles antes de iniciar.
+      ["./wait-for-it.sh", "eureka-server:8761", "--", "./wait-for-it.sh", "config-server:8888", "--", "java", "-jar", "app.jar"]
+
+  orders-service:
+    # Servicio de órdenes.
+    build:
+      context: ./orders-service
+      dockerfile: Dockerfile
+    volumes:
+      - ./wait-for-it.sh:/wait-for-it.sh
+    ports:
+      # Expone el puerto 8082 para el servicio de órdenes.
+      - "8082:8082"
+    environment:
+      # Configuración del servicio, incluyendo Kafka, Eureka y el servidor de configuración.
+      SPRING_DATASOURCE_URL: jdbc:h2:mem:ordersdb
+      SPRING_PROFILES_ACTIVE: docker
+      SPRING_KAFKA_BOOTSTRAP_SERVERS: kafka:9092
+      SPRING_CLOUD_CONFIG_URI: http://config-server:8888
+      EUREKA_DEFAULT_ZONE: http://eureka-server:8761/eureka
+      EUREKA_INSTANCE_HOSTNAME: orders-service
+      EUREKA_INSTANCE_ID: orders-service:$${server.port}
+    depends_on:
+      # Depende de varios servicios, incluyendo Kafka y productos.
+      - config-server
+      - eureka-server
+      - kafka
+      - products-service
+    entrypoint:
+      # Espera a que los servicios dependientes estén disponibles antes de iniciar.
+      ["./wait-for-it.sh", "eureka-server:8761", "--", "./wait-for-it.sh", "config-server:8888", "--", "./wait-for-it.sh", "kafka:9092", "--", "./wait-for-it.sh", "products-service:8081", "--", "java", "-jar", "app.jar"]
+
+  inventory-service:
+    # Servicio de inventario.
+    build:
+      context: ./inventory-service
+      dockerfile: Dockerfile
+    volumes:
+      - ./wait-for-it.sh:/wait-for-it.sh
+    container_name: inventory-service
+    depends_on:
+      # Depende de varios servicios, incluyendo Kafka y órdenes.
+      - kafka
+      - config-server
+      - eureka-server
+      - products-service
+      - orders-service
+    ports:
+      # Expone el puerto 8083 para el servicio de inventario.
+      - "8083:8083"
+    environment:
+      # Configuración del servicio, incluyendo Kafka, Eureka y el servidor de configuración.
+      SPRING_PROFILES_ACTIVE: docker
+      SPRING_DATASOURCE_URL: jdbc:h2:mem:inventorydb
+      SPRING_KAFKA_BOOTSTRAP_SERVERS: kafka:9092
+      SPRING_CLOUD_CONFIG_URI: http://config-server:8888
+      EUREKA_DEFAULT_ZONE: http://eureka-server:8761/eureka
+      EUREKA_INSTANCE_HOSTNAME: inventory-service
+      EUREKA_INSTANCE_ID: inventory-service:$${server.port}
+    entrypoint:
+      # Espera a que los servicios dependientes estén disponibles antes de iniciar.
+      ["./wait-for-it.sh", "eureka-server:8761", "--", "./wait-for-it.sh", "config-server:8888", "--", "./wait-for-it.sh", "kafka:9092", "--", "./wait-for-it.sh", "products-service:8081", "--", "./wait-for-it.sh", "orders-service:8082", "--", "java", "-jar", "app.jar"]
+
+  prometheus:
+    # Servicio de Prometheus para monitoreo.
+    image: prom/prometheus
+    container_name: prometheus
+    volumes:
+      # Monta el archivo de configuración de Prometheus.
+      - ./prometheus/prometheus.yml:/etc/prometheus/prometheus.yml
+    ports:
+      # Expone el puerto 9091 para Prometheus.
+      - "9091:9090"
+
+  grafana:
+    # Servicio de Grafana para visualización de métricas.
+    image: grafana/grafana
+    container_name: grafana
+    ports:
+      # Expone el puerto 3000 para Grafana.
+      - "3000:3000"
+    volumes:
+      # Monta un volumen para persistir datos de Grafana.
+      - grafana_data:/var/lib/grafana
+
+  auth-service:
+    # Servicio de autenticación.
+    build:
+      context: ./auth-service
+      dockerfile: Dockerfile
+    volumes:
+      - ./wait-for-it.sh:/wait-for-it.sh
+    ports:
+      # Expone el puerto 8084 para el servicio de autenticación.
+      - "8084:8084"
+    environment:
+      # Configuración del servicio, incluyendo el servidor de configuración.
+      SPRING_DATASOURCE_URL: jdbc:h2:mem:userdb
+      SPRING_PROFILES_ACTIVE: docker
+      SPRING_CLOUD_CONFIG_URI: http://config-server:8888
+    depends_on:
+      # Depende del servidor de configuración y Kafka.
+      - config-server
+      - kafka
+    entrypoint:
+      # Espera a que los servicios dependientes estén disponibles antes de iniciar.
+      ["./wait-for-it.sh", "config-server:8888", "--", "./wait-for-it.sh", "kafka:9092", "--", "java", "-jar", "app.jar"]
+
+volumes:
+  grafana_data:
+    # Volumen para persistir datos de Grafana.
+    driver: local

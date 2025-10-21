@@ -1,0 +1,11 @@
+com\example\demo\inventory\adapters\InventoryResponse.class
+com\example\demo\inventory\entities\Inventory$InventoryBuilder.class
+com\example\demo\inventory\repository\InventoryRepository.class
+com\example\demo\config\SwaggerConfig.class
+com\example\demo\controller\HelloWorldController.class
+com\example\demo\inventory\adapters\InventoryRequest.class
+com\example\demo\inventory\service\InventoryService.class
+com\example\demo\inventory\api\InventoryController.class
+com\example\demo\inventory\service\InventoryServiceImpl.class
+com\example\demo\InventoryServiceApplication.class
+com\example\demo\inventory\entities\Inventory.class

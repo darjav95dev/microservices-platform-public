@@ -1,0 +1,9 @@
+spring:
+  config:
+    activate:
+      on-profile: local
+
+products:
+  service:
+    url: http://localhost:8081/api/v1/products
+

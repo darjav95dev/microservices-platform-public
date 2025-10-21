@@ -1,6 +1,33 @@
 # microserviciosCurso2025
 
+## Servicios principales
 
+1. **eureka-server**:  
+   Servidor de registro Eureka para la detección de servicios. Permite que los microservicios se registren y descubran entre sí.
+
+2. **gateway-service**:  
+   Puerta de enlace que enruta las solicitudes a los microservicios. Actúa como un punto de entrada único para las solicitudes externas.
+
+3. **zookeeper y kafka**:  
+   Configuración de Apache Kafka con Zookeeper para mensajería. Kafka se utiliza para la comunicación asíncrona entre microservicios, mientras que Zookeeper gestiona la configuración y coordinación de Kafka.
+
+4. **kafka-ui**:  
+   Interfaz gráfica para gestionar Kafka. Permite visualizar y administrar los topics, mensajes y configuraciones de Kafka.
+
+5. **config-server**:  
+   Servidor de configuración centralizado para los microservicios. Proporciona configuraciones externas a los microservicios, facilitando la gestión de entornos.
+
+6. **products-service, orders-service, inventory-service, auth-service**:  
+   Microservicios individuales con configuraciones específicas. Cada uno tiene una funcionalidad particular dentro del sistema:
+    - **products-service**: Gestión de productos.
+    - **orders-service**: Gestión de pedidos.
+    - **inventory-service**: Gestión de inventarios.
+    - **auth-service**: Gestión de autenticación y usuarios.
+
+7. **prometheus y grafana**:  
+   Herramientas de monitoreo y visualización.
+    - **Prometheus**: Recolecta métricas de los servicios.
+    - **Grafana**: Visualiza las métricas recolectadas en dashboards personalizables.
 
 ## Getting started
 

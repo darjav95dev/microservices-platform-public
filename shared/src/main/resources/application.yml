@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: shared
+  cloud:
+    config:
+      uri: http://localhost:8888
+      name: shared
+      profile: default
+      label: master

@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: shared
+  cloud:
+    config:
+      uri: http://localhost:8888
+      fail-fast: true
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          secret: MkcrjDT7lZuCDudubIJL21NDLOIXn/RnFAuD4JHet0i/Sx69C8pk6B65I33EGAqt
